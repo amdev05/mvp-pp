@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profil Pesantren - Soft &amp; Serene</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Quicksand:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#17cf36", // Vibrant primary as requested in system prompt override
+              "background-light": "#f6f8f6",
+              "background-dark": "#112114",
+              "surface": "#FFFFFF",
+              "text-main": "#2D422D",
+              "muted": "#A8C2A8",
+              "accent": "#E08E6D",
+            },
+            fontFamily: {
+              "display": ["Nunito", "sans-serif"],
+              "body": ["Quicksand", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "1rem", 
+              "lg": "1.5rem", 
+              "xl": "2rem", 
+              "2xl": "2.5rem",
+              "full": "9999px"
+            },
+            boxShadow: {
+              'soft': '0 12px 32px rgba(23, 207, 54, 0.08)', // Tinted with primary
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #f6f8f6;
+            color: #2D422D;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Nunito', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light min-h-screen relative pb-24">
+<!-- Shared TopAppBar -->
+<div class="sticky top-0 z-50 w-full flex flex-col bg-background-light shadow-sm">
+<div class="flex items-center px-4 py-3 justify-between">
+<button aria-label="Go back" class="text-text-main flex size-12 shrink-0 items-center justify-center rounded-full active:bg-black/5 transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-text-main text-xl font-bold leading-tight flex-1 text-center pr-12 font-display">Profil Pesantren</h1>
+</div>
+</div>
+<main class="px-4 py-2 space-y-8">
+<!-- Hero Section -->
+<section class="animate-fade-in-up">
+<div class="w-full h-64 rounded-2xl bg-surface shadow-soft overflow-hidden relative" data-alt="A serene, soft-focus photograph of a modern, beautifully designed Islamic boarding school (Pesantren) campus during golden hour. The architecture blends traditional elements with contemporary minimalism, surrounded by lush, vibrant greenery. The lighting is warm and inviting, casting soft shadows, creating a calm, trustworthy, and inspiring educational environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsEdYoFcuzQ0_Rr28nuXNTz8JQVn1Tb_iQRr9wr6pvXhruoigS1vOm_Ij7mZwobHMel0VR_VoQgMtd3QFk-icv1tJaSHCFS0BRJf61NpRoh73JLQgNl8OUc-MkTmVO9ZMMACDIbx5WbGc0rY6-YV0ZkZOfJ65erKC9hdkTLuXrjKe4uUxUsIeQMEBOHtf0o4_0x-SzD3Wu09hP1D7KNdn6tZZwGxdUPeHqekP9jFtPnaP77dB9zOJJvGpkD7SArFsJQYLjX3ba7N4')">
+<!-- Overlay gradient for text legibility if needed, though mostly image -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<span class="inline-block px-3 py-1 bg-primary/90 rounded-full text-xs font-semibold mb-2 shadow-sm backdrop-blur-sm">Sejak 1998</span>
+<h2 class="text-2xl font-bold font-display drop-shadow-md">Membangun Generasi Rabbani</h2>
+</div>
+</div>
+</section>
+<!-- Tentang Kami -->
+<section class="space-y-3">
+<div class="flex items-center gap-2 mb-2">
+<div class="p-2 bg-primary/10 rounded-full text-primary">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+</div>
+<h3 class="text-xl font-bold text-text-main font-display">Tentang Kami</h3>
+</div>
+<div class="bg-surface p-5 rounded-2xl shadow-soft">
+<p class="text-text-main/80 leading-relaxed font-medium">
+                    Pesantren kami adalah lembaga pendidikan Islam modern yang memadukan kurikulum nasional dan kepesantrenan. Kami berkomitmen untuk mencetak generasi yang unggul dalam ilmu pengetahuan, teknologi, serta memiliki akhlakul karimah yang berlandaskan Al-Qur'an dan As-Sunnah. Lingkungan belajar dirancang agar asri, nyaman, dan mendukung perkembangan holistik santri.
+                </p>
+</div>
+</section>
+<!-- Visi & Misi -->
+<section class="space-y-4">
+<h3 class="text-xl font-bold text-text-main font-display px-1">Visi &amp; Misi</h3>
+<div class="space-y-4">
+<!-- Visi Card -->
+<div class="bg-primary/5 border border-primary/10 p-5 rounded-2xl relative overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-10 text-primary">
+<span class="material-symbols-outlined" data-icon="visibility" style="font-size: 80px;">visibility</span>
+</div>
+<h4 class="font-bold text-lg mb-2 text-primary font-display flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="flag">flag</span> Visi
+                    </h4>
+<p class="text-text-main font-medium relative z-10">
+                        Menjadi lembaga pendidikan Islam terkemuka yang melahirkan pemimpin masa depan yang bertakwa, berakhlak mulia, cerdas, dan mandiri.
+                    </p>
+</div>
+<!-- Misi Card -->
+<div class="bg-surface p-5 rounded-2xl shadow-soft">
+<h4 class="font-bold text-lg mb-3 text-accent font-display flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="track_changes">track_changes</span> Misi
+                    </h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<div class="mt-0.5 w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center shrink-0">
+<div class="w-2 h-2 rounded-full bg-accent"></div>
+</div>
+<span class="text-text-main/80 font-medium">Menyelenggarakan pendidikan Islam yang komprehensif dan berkualitas.</span>
+</li>
+<li class="flex items-start gap-3">
+<div class="mt-0.5 w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center shrink-0">
+<div class="w-2 h-2 rounded-full bg-accent"></div>
+</div>
+<span class="text-text-main/80 font-medium">Membina karakter santri melalui pembiasaan ibadah dan akhlak mulia.</span>
+</li>
+<li class="flex items-start gap-3">
+<div class="mt-0.5 w-6 h-6 rounded-full bg-accent/20 flex items-center justify-center shrink-0">
+<div class="w-2 h-2 rounded-full bg-accent"></div>
+</div>
+<span class="text-text-main/80 font-medium">Mengembangkan potensi kemandirian dan jiwa kepemimpinan santri.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Fasilitas Grid -->
+<section class="space-y-4">
+<div class="flex items-center justify-between px-1">
+<h3 class="text-xl font-bold text-text-main font-display">Fasilitas Utama</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Fasilitas Item 1 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-soft group">
+<div class="h-28 bg-muted/20 w-full relative" data-alt="A bright, airy modern classroom inside an Islamic school. The room features rounded wooden desks, soft natural lighting streaming through large windows, and subtle green accents in the decor. The atmosphere is quiet, focused, and inviting, creating a perfect learning environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA9P5SBgUzQH-SYktEjmGa4mVvW_cVyE042CJspfUdDm3w9bprwTLiMHdKjTO9j5FXhoPoya_SszHxYbdP638YascNsi2MD18LE6fZ4mLYKJs_QhWw67PXeDjUlwjIoOgGxDcCtAGytS5lXAkgsCwfj8vY4LJ5YTbelqx_E-ibAb-XF0GAT119X_DbPWtkTf1O8sgr_w_mDf5DAy4TgnWmbc5dK93zn3KIfYw4JBSvzk2u-X4evfq24GBwK15M8NqerCE9VZziaEcg')"></div>
+<div class="p-3">
+<h5 class="font-bold text-text-main text-sm font-display mb-1">Ruang Kelas Nyaman</h5>
+<p class="text-xs text-text-main/60 font-medium line-clamp-2">Dilengkapi AC dan multimedia untuk mendukung KBM.</p>
+</div>
+</div>
+<!-- Fasilitas Item 2 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-soft group">
+<div class="h-28 bg-muted/20 w-full relative" data-alt="A beautiful, spacious mosque interior designed with soft, sweeping arches and minimalist geometric patterns. Natural light filters down onto soft, plush green carpets. The space feels incredibly tranquil, spiritual, and clean, embodying a serene place of worship." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvQB_jiWZ3qLzWXTVV8cnnG0HciCFMzDACvln9rg95XLtgsfUx229cojP24Op5zjJymSu_HaOb-1Rz0sbYxCNiK1y931o27poftXlBtNZCuGbFt14t_PKYzCzOnK7Hzy1LJ7MnDKYV6wXPREc2bOm3pTJ9Zmza1hMSNjoUyR6jbj3cQm2o2RXBaXyStUNdhUby_XbWXGDk0kn9Ow51oZH7jiLvatofFusc_oL3g2uzyuJ_GZAfVFt0odU9SpHMyqDgkmvzvwftqJs')"></div>
+<div class="p-3">
+<h5 class="font-bold text-text-main text-sm font-display mb-1">Masjid Jami'</h5>
+<p class="text-xs text-text-main/60 font-medium line-clamp-2">Pusat ibadah dan kegiatan keagamaan santri.</p>
+</div>
+</div>
+<!-- Fasilitas Item 3 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-soft group">
+<div class="h-28 bg-muted/20 w-full relative" data-alt="A cozy, modern library with curved wooden bookshelves filled with neatly arranged books. Comfortable pill-shaped seating areas are scattered around. The lighting is warm and soft, creating a calm, intellectual atmosphere ideal for reading and study." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPHqvdcsJcM-0TJOojrMINT3uiBHvHrk2hb8U_TlqoY9FIm10MLsd-ey9v6hFdpHj0-ztoRIP1gjrlvIYxsW9BhmGNwTNboA6ieJQpU4ATiuM1UaK-QjwEA8dW0q7YX1H0JkzLmB6ZLxD0L5rMbOxryegE8rJ4gAdk2zLnaK6jhqzMNr5OKhU5P8PFxStXHL541fI1HBqUfmSbSFoAeeWy6MaIdBytUbB8Tqc8KiUm_CPDUaOFTF7w3QRu18wmTUQvdHcFywRnsT8')"></div>
+<div class="p-3">
+<h5 class="font-bold text-text-main text-sm font-display mb-1">Perpustakaan</h5>
+<p class="text-xs text-text-main/60 font-medium line-clamp-2">Koleksi buku lengkap untuk referensi belajar.</p>
+</div>
+</div>
+<!-- Fasilitas Item 4 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-soft group">
+<div class="h-28 bg-muted/20 w-full relative" data-alt="A clean, well-lit student dormitory room. The beds are neatly made, and the furniture features soft, rounded edges. The color palette includes soft whites and sage greens, creating a restful, secure, and comfortable living space for students." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCW5THkaQSzcENH6tuwLRzjM41475EU4g-wm5oCfbM6PU5bsEMPDuzccelZReoRtpjmHRymmdKbwdNvi1f89tklz3hIUPgDBieBhvaDGs4_McK8ZQiJhHKZsADCu36ACMbs3DU5r5yMx8VnQF2v6exz3TCapwkTrdj7Nx5Oq6-Dl3lQyL9AETn6ETyZGuBcyUTfjV131pvJvl8gEPd5ADFRvtPahzRW5MZnLlQifwq5kkLuYSYS7RB35LQ82wl_4Ss5U1gZaMyfuAI')"></div>
+<div class="p-3">
+<h5 class="font-bold text-text-main text-sm font-display mb-1">Asrama Bersih</h5>
+<p class="text-xs text-text-main/60 font-medium line-clamp-2">Tempat tinggal yang nyaman dengan pengawasan 24 jam.</p>
+</div>
+</div>
+</div>
+</section>
+<div class="h-8"></div> <!-- Spacer for bottom FAB -->
+</main>
+<!-- Floating Action Button (Daftar Sekarang) -->
+<div class="fixed bottom-6 left-4 right-4 z-50">
+<button class="w-full bg-primary text-white font-display font-bold text-lg py-4 rounded-full shadow-soft flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span>Daftar Sekarang</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</body></html>

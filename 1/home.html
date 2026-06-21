@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Heritage Elegance - Pesantren</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;1,400&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A2E1F",
+              "background-light": "#F9F8F6",
+              "background-dark": "#10221a",
+              "surface": "#FFFFFF",
+              "text-main": "#1A1C19",
+              "muted": "#8D9690",
+              "accent": "#C8A97E"
+            },
+            fontFamily: {
+              "display": ["Playfair Display", "serif"],
+              "body": ["DM Sans", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "4px",
+              "sm": "2px",
+              "md": "4px",
+              "lg": "8px",
+              "full": "9999px"
+            },
+            boxShadow: {
+              "subtle": "0 4px 20px rgba(0, 0, 0, 0.04)"
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #F9F8F6;
+            color: #1A1C19;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Editorial Styling */
+        .hairline-divider {
+            border-top: 1px solid #E4E7E5;
+        }
+        
+        .hero-overlay {
+            background-color: #0A2E1F;
+            mix-blend-mode: multiply;
+            opacity: 0.85;
+        }
+        
+        .accent-underline {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .accent-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: #C8A97E;
+        }
+        
+        /* Animations */
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.05); }
+        }
+        
+        .animate-pulse-slow {
+            animation: pulse-slow 3s ease-in-out infinite;
+        }
+        
+        @keyframes fade-in {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade-in {
+            animation: fade-in 1s ease-out forwards;
+        }
+        
+        /* Loading Overlay */
+        #loading-overlay {
+            transition: opacity 0.5s ease;
+        }
+        #loading-overlay.hidden-fade {
+            opacity: 0;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light min-h-screen relative pb-24">
+<!-- Loading Overlay -->
+<div class="fixed inset-0 z-50 bg-background-light flex flex-col items-center justify-center hidden-fade" id="loading-overlay">
+<div class="w-16 h-16 mb-6 text-primary animate-pulse-slow">
+<svg class="w-full h-full" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12 2L2 7l10 5 10-5-10-5zm0 14.5l-10-5v2.5l10 5 10-5v-2.5l-10 5zm0-4.5l-10-5v2.5l10 5 10-5v-2.5l-10 5z"></path>
+</svg>
+</div>
+<p class="font-display italic text-primary text-xl tracking-wide opacity-0 animate-fade-in" style="animation-delay: 0.5s;">Memuat...</p>
+</div>
+<!-- Shared TopAppBar (Included based on rule: "Destination" screen, not a focused task flow yet) -->
+<div class="relative flex h-auto w-full flex-col bg-surface group/design-root overflow-x-hidden border-b border-[#E4E7E5]">
+<div class="flex items-center bg-surface p-4 pb-4 justify-between max-w-4xl mx-auto w-full">
+<h2 class="text-primary font-display text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pl-12 pr-12">Pesantren Rabbani</h2>
+</div>
+</div>
+<main class="max-w-4xl mx-auto bg-surface shadow-subtle min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-[707px] min-h-[600px] w-full flex items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 bg-cover bg-center" data-alt="A prestigious, high-end black and white architectural photograph of a grand classical Islamic boarding school building featuring elegant archways and serene courtyards. The lighting is dramatic yet soft, creating a formal and timeless mood. The image is styled like an expensive editorial spread, characterized by deep blacks and bright whites, exuding heritage and authority." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD2tqPIjkNbZzHn6WJVxd-5thup4q_1lI_M6W7NqQanyfpxC2Ho69fXL72VAXSvfQo_a21xDNSDFHG_A1sRptKNYP8DDwJbKd0e2DW3id2JJY1QFNdAMDa85DMOZBXaRJ71KzxJY72vA47vV4vrK7k4JErqOn8UicSPI-Deu0KbzCNH_ylXISIDBEpaKNdDivz32iS4NHkfyrojgPMcBf13f_r3Pab8HVgfo1nnkI9j-5uSQE0egQj9R8njQmxFA6hI8QcMhC00rfM')"></div>
+<!-- Tint Overlay -->
+<div class="absolute inset-0 z-10 hero-overlay"></div>
+<!-- Gradient for text readability -->
+<div class="absolute inset-0 z-10 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<!-- Content -->
+<div class="relative z-20 flex flex-col items-center justify-center text-center px-6 max-w-2xl mt-12">
+<span class="text-accent uppercase tracking-[0.1em] text-xs font-medium mb-4">Pendidikan Islam Premium</span>
+<h1 class="text-surface font-display text-4xl md:text-5xl font-bold leading-tight tracking-[-0.02em] mb-6">
+                    Membentuk Generasi Rabbani
+                </h1>
+<p class="text-surface/90 text-sm md:text-base font-normal leading-relaxed max-w-md mx-auto">
+                    Warisan keilmuan Islam berpadu dengan modernitas dalam ruang lingkup arsitektur berkelas dan fasilitas premium.
+                </p>
+</div>
+</section>
+<!-- Statistics Bar -->
+<section class="bg-surface px-6 py-12">
+<div class="flex flex-wrap gap-8 justify-center max-w-3xl mx-auto">
+<div class="flex min-w-[120px] flex-1 flex-col gap-2 text-center">
+<p class="text-muted text-xs uppercase tracking-[0.05em] font-medium">Pengalaman</p>
+<p class="text-text-main font-display text-2xl md:text-3xl font-bold leading-tight">24 Tahun</p>
+</div>
+<!-- Divider visible only on larger screens -->
+<div class="hidden md:block w-px h-12 bg-[#E4E7E5] self-center"></div>
+<div class="flex min-w-[120px] flex-1 flex-col gap-2 text-center">
+<p class="text-muted text-xs uppercase tracking-[0.05em] font-medium">Populasi</p>
+<p class="text-text-main font-display text-2xl md:text-3xl font-bold leading-tight">1.200 Santri</p>
+</div>
+<div class="hidden md:block w-px h-12 bg-[#E4E7E5] self-center"></div>
+<div class="flex min-w-[120px] flex-1 flex-col gap-2 text-center">
+<p class="text-muted text-xs uppercase tracking-[0.05em] font-medium">Kurikulum</p>
+<p class="text-text-main font-display text-2xl md:text-3xl font-bold leading-tight">Al-Azhar</p>
+</div>
+</div>
+</section>
+<div class="hairline-divider mx-6"></div>
+<!-- Editorial Content Section -->
+<section class="px-6 py-16 max-w-2xl mx-auto">
+<h2 class="font-display text-2xl md:text-3xl italic text-primary mb-10 accent-underline">Filosofi Pendidikan</h2>
+<div class="space-y-6 text-text-main text-[15px] leading-[1.6]">
+<p>
+                    Berdiri di atas tanah seluas 10 hektar dengan lanskap yang dirancang cermat, Pesantren Rabbani tidak sekadar menawarkan pendidikan formal, melainkan sebuah lingkungan imersif untuk menempa karakter.
+                </p>
+<p>
+                    Kami percaya bahwa ruang fisik mempengaruhi ruang batin. Oleh karena itu, setiap sudut asrama dan kelas dibangun dengan estetika minimalis modern yang menghargai ketenangan, kebersihan, dan kedisiplinan—mencerminkan nilai-nilai luhur ajaran Islam.
+                </p>
+</div>
+<!-- Inline Image / Highlight -->
+<div class="mt-12 mb-10 rounded overflow-hidden shadow-subtle border border-[#E4E7E5]">
+<div class="h-64 bg-cover bg-center w-full" data-alt="A minimalist, high-key lighting photograph of an elegant reading room inside an Islamic boarding school. The room features dark wood furniture contrasting with pristine white walls, bathed in soft natural light from tall windows. The mood is serene, quiet, and intellectually stimulating, fitting a premium educational institution's editorial brochure." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYyCQ2lzh2HC2LQE-To1Hz9zmx6HiOwr7EFQeiblHaFzemWA6cHdGSRiuOKKpvAKWX_Xoc4wRAye4HZpNii3rht0PGKTA8SOBeq8bMVHZEsmi2vaU4w7yBUYOsKUbFjOJIedMcUVZ9PwRwfTiCCffPS0M_J5ZXV0w8LC0Eg_xT7hgLaPIirhgWwGB51qi22ml7Z10rlvDTAVJIvSfw3b5jWRbxO92X7XlWnUmKd1Jwb1okF0yH3uKcxUmekBXZRPIdoxp8A809dNA')"></div>
+<div class="p-4 bg-background-light">
+<p class="text-xs text-muted font-medium uppercase tracking-[0.05em] text-center">Perpustakaan Utama Ibnu Sina</p>
+</div>
+</div>
+<div class="space-y-6 text-text-main text-[15px] leading-[1.6]">
+<p>
+                    Dengan kurikulum yang diadopsi langsung dari Universitas Al-Azhar Kairo, dipadukan dengan standar kompetensi nasional, para santri disiapkan untuk menjadi pemimpin masa depan yang tidak hanya unggul secara akademis, namun juga kokoh secara spiritual.
+                </p>
+</div>
+</section>
+<div class="hairline-divider mx-6"></div>
+<!-- Facilities Teaser -->
+<section class="px-6 py-16 max-w-3xl mx-auto">
+<h2 class="font-display text-2xl md:text-3xl italic text-primary mb-10 accent-underline text-center">Fasilitas Eksklusif</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Facility Item -->
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded bg-background-light border border-[#E4E7E5] flex items-center justify-center text-accent shrink-0">
+<span class="material-symbols-outlined text-2xl" data-icon="apartment">apartment</span>
+</div>
+<div>
+<h3 class="font-display font-semibold text-lg text-primary mb-2">Asrama Premium</h3>
+<p class="text-sm text-muted leading-relaxed">Ruang istirahat ber-AC dengan desain ergonomis, dibatasi maksimal 4 santri per kamar untuk memastikan privasi dan kenyamanan belajar.</p>
+</div>
+</div>
+<!-- Facility Item -->
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded bg-background-light border border-[#E4E7E5] flex items-center justify-center text-accent shrink-0">
+<span class="material-symbols-outlined text-2xl" data-icon="restaurant">restaurant</span>
+</div>
+<div>
+<h3 class="font-display font-semibold text-lg text-primary mb-2">Pusat Kuliner Terpadu</h3>
+<p class="text-sm text-muted leading-relaxed">Sistem katering dengan pengawasan ahli gizi, menyajikan menu sehat dan variatif dalam ruang makan bergaya kontemporer.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating CTA Bottom -->
+<div class="fixed bottom-0 left-0 w-full z-40 p-4 bg-gradient-to-t from-surface via-surface to-transparent pb-6 pointer-events-none">
+<div class="max-w-md mx-auto pointer-events-auto">
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-sm h-14 px-6 bg-accent shadow-lg shadow-accent/20 transition-transform active:scale-[0.98]" onclick="simulateTransition()">
+<span class="text-primary text-sm font-medium uppercase tracking-[0.05em] mr-2">Portal PPDB 2024/2025</span>
+<span class="material-symbols-outlined text-primary text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+        // Simulation of loading state initially
+        document.addEventListener("DOMContentLoaded", () => {
+            const loader = document.getElementById('loading-overlay');
+            loader.classList.remove('hidden-fade');
+            
+            setTimeout(() => {
+                loader.classList.add('hidden-fade');
+            }, 1500); // Hide after 1.5s to show content
+        });
+
+        // Simulation of transition to PPDB Portal
+        function simulateTransition() {
+            // In a real app, this would route to the PPDB portal.
+            // Here we'll just show the loading state again to simulate the transition slide-up.
+            const loader = document.getElementById('loading-overlay');
+            loader.classList.remove('hidden-fade');
+            
+            setTimeout(() => {
+                alert("Transisi Slide-Up ke Portal PPDB (Beranda) dipicu.");
+                loader.classList.add('hidden-fade');
+            }, 1000);
+        }
+    </script>
+</body></html>

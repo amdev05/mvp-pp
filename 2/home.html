@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pesantren Digital - Beranda</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#0a200f",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#4a624c",
+                        "on-secondary-fixed": "#370e00",
+                        "outline-variant": "#c2c8be",
+                        "on-background": "#0c200e",
+                        "on-surface": "#0c200e",
+                        "on-secondary": "#ffffff",
+                        "surface-card": "#FFFFFF",
+                        "secondary-container": "#fda684",
+                        "on-secondary-container": "#773a1f",
+                        "outline": "#737970",
+                        "surface-tint": "#456646",
+                        "error-soft": "#FFF0F0",
+                        "tertiary-fixed-dim": "#b3cdb3",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#d0e9cc",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#d0e9cc",
+                        "surface-dim": "#c8e1c4",
+                        "on-primary-fixed-variant": "#2e4e30",
+                        "surface-container-high": "#d6efd1",
+                        "surface-container": "#dbf5d7",
+                        "on-tertiary-fixed-variant": "#354c38",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdbce",
+                        "on-primary": "#ffffff",
+                        "background-canvas": "#F9FBF9",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#72351b",
+                        "on-primary-container": "#f7fff2",
+                        "inverse-surface": "#213521",
+                        "on-tertiary-container": "#f7fff3",
+                        "background": "#ebffe6",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#cfeace",
+                        "error-base": "#D35F5F",
+                        "secondary": "#8f4c30",
+                        "on-primary-fixed": "#012108",
+                        "inverse-primary": "#abd0a9",
+                        "inverse-on-surface": "#def8da",
+                        "surface": "#ebffe6",
+                        "surface-bright": "#ebffe6",
+                        "primary-fixed": "#c6edc4",
+                        "secondary-fixed-dim": "#ffb598",
+                        "surface-container-low": "#e1fbdc",
+                        "shadow-tint": "rgba(107, 142, 107, 0.08)",
+                        "primary": "#436444",
+                        "on-surface-variant": "#424841",
+                        "tertiary-container": "#627b64",
+                        "primary-container": "#5b7d5b",
+                        "primary-fixed-dim": "#abd0a9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "4xl": "2rem",
+                        "5xl": "3rem"
+                    },
+                    "spacing": {
+                        "margin-lg": "24px",
+                        "tap-target": "48px",
+                        "unit": "8px",
+                        "fab-size": "56px",
+                        "gutter-md": "16px",
+                        "nav-height": "80px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Quicksand"],
+                        "headline-xl": ["Nunito Sans"],
+                        "label-md": ["Quicksand"],
+                        "headline-lg-mobile": ["Nunito Sans"],
+                        "headline-lg": ["Nunito Sans"],
+                        "button-text": ["Nunito Sans"],
+                        "body-lg": ["Quicksand"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "500" }],
+                        "headline-xl": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-lg": ["24px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "button-text": ["16px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        .soft-arch {
+            border-bottom-left-radius: 50% 10%;
+            border-bottom-right-radius: 50% 10%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-canvas text-on-background min-h-screen font-body-md antialiased pb-[160px] md:pb-0 pt-[80px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-tint transition-all duration-300 ease-in-out flex items-center justify-between px-margin-lg h-nav-height bg-surface dark:bg-surface-dim">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" data-weight="fill" style="font-size: 32px;">spa</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-primary-fixed-dim font-bold">Pesantren Digital</h1>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold font-label-md text-label-md hover:opacity-80 transition-all duration-300 ease-in-out" href="#">Beranda</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:opacity-80 transition-all duration-300 ease-in-out" href="#">Informasi</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:opacity-80 transition-all duration-300 ease-in-out" href="#">PPDB</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:opacity-80 transition-all duration-300 ease-in-out" href="#">Profil</a>
+</nav>
+<div class="hidden md:flex">
+<button class="bg-secondary text-on-secondary font-button-text text-button-text rounded-full px-6 py-3 hover:opacity-90 transition-all active:scale-95">Daftar Sekarang</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative bg-primary-container text-on-primary-container pt-8 pb-32 px-margin-lg soft-arch overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 50% 0%, #ffffff 0%, transparent 70%);"></div>
+<div class="max-w-4xl mx-auto text-center relative z-10 pt-4">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-4 py-1.5 rounded-full mb-6 shadow-sm">
+                    Penerimaan Santri Baru 2024 Dibuka
+                </span>
+<h2 class="font-headline-xl text-headline-xl mb-6 tracking-tight text-on-primary-container">
+                    Membangun Generasi <br/>Cerdas &amp; Berakhlak Mulia
+                </h2>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto mb-10 text-on-primary-container/90">
+                    Pendidikan holistik yang memadukan ilmu agama, teknologi, dan karakter untuk mencetak pemimpin masa depan.
+                </p>
+</div>
+<!-- Floating Decorative Element -->
+<div class="absolute top-10 left-10 opacity-20">
+<span class="material-symbols-outlined" style="font-size: 120px;">menu_book</span>
+</div>
+<div class="absolute bottom-20 right-10 opacity-20">
+<span class="material-symbols-outlined" style="font-size: 80px;">local_florist</span>
+</div>
+</section>
+<!-- Floating Quick Actions -->
+<section class="relative z-20 -mt-20 px-margin-lg mb-16 max-w-5xl mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<!-- Action Card 1 -->
+<a class="bg-surface-card rounded-3xl p-5 shadow-[0_8px_24px_rgba(107,142,107,0.12)] flex flex-col items-center justify-center text-center hover:-translate-y-1 transition-transform duration-300 group" href="#">
+<div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary-container transition-colors duration-300" style="font-size: 28px;">school</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Program<br/>Pendidikan</span>
+</a>
+<!-- Action Card 2 -->
+<a class="bg-surface-card rounded-3xl p-5 shadow-[0_8px_24px_rgba(107,142,107,0.12)] flex flex-col items-center justify-center text-center hover:-translate-y-1 transition-transform duration-300 group" href="#">
+<div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary-container transition-colors duration-300" style="font-size: 28px;">apartment</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Fasilitas<br/>Kampus</span>
+</a>
+<!-- Action Card 3 -->
+<a class="bg-surface-card rounded-3xl p-5 shadow-[0_8px_24px_rgba(107,142,107,0.12)] flex flex-col items-center justify-center text-center hover:-translate-y-1 transition-transform duration-300 group" href="#">
+<div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary-container transition-colors duration-300" style="font-size: 28px;">groups</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Kehidupan<br/>Santri</span>
+</a>
+<!-- Action Card 4 -->
+<a class="bg-surface-card rounded-3xl p-5 shadow-[0_8px_24px_rgba(107,142,107,0.12)] flex flex-col items-center justify-center text-center hover:-translate-y-1 transition-transform duration-300 group" href="#">
+<div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mb-4 group-hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary-container transition-colors duration-300" style="font-size: 28px;">contact_support</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">Pusat<br/>Bantuan</span>
+</a>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="px-margin-lg py-8 max-w-6xl mx-auto mb-12">
+<div class="flex items-end justify-between mb-8">
+<div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-2">Mengapa Memilih Kami?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Lingkungan belajar yang kondusif dan modern.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-2 bg-surface-container-low rounded-[2rem] p-8 relative overflow-hidden flex flex-col justify-end min-h-[300px]">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-multiply filter grayscale sepia-[0.3] hue-rotate-[70deg]" data-alt="A bright, modern classroom inside an Islamic boarding school. The room features warm wood desks, clean white walls, and large windows letting in abundant soft, natural sunlight. The aesthetic is serene, organized, and focused on learning, utilizing a gentle sage and soft neutral color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe73ffN8TKMlo_75xfdZKEEIkoPXoWaMQTkeh6wkobWvYAxPS1piGaMsIDgdlHr6ZQjSnceeUFm_rMn1ezN9l8j5IFh3ofbJlE2pyarVoBwD0a_appgSjnUsmwQyolUtqwqQrlTgJSQC37cmqEotb7rZw2FdE7tZuLI33NKxpzYIaxRTxZSR1EVShJpxL5jPr6a6PsSC7BgcWGvTp2vewaOAFY8FfTmvxW4Ts7yrTpfmoy9ejho6uuVVrRtJwhVNhgfa7-fUnCKoU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-surface-container-low/80 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined text-primary fill">psychology</span>
+</div>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-3">Kurikulum Terintegrasi</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Memadukan kurikulum nasional dan kepesantrenan dengan penekanan pada literasi digital dan bahasa asing.</p>
+</div>
+</div>
+<!-- Tall Card -->
+<div class="bg-secondary-container rounded-[2rem] p-8 relative overflow-hidden flex flex-col min-h-[300px]">
+<div class="w-12 h-12 bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-secondary-container fill">favorite</span>
+</div>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile text-on-secondary-container mb-3 mt-auto">Pembinaan Karakter</h4>
+<p class="font-body-md text-body-md text-on-secondary-container/90">Pendampingan 24 jam oleh ustadz/ustadzah berpengalaman untuk membentuk akhlakul karimah.</p>
+</div>
+</div>
+</section>
+<!-- Carousel / News -->
+<section class="py-12 bg-surface-container-lowest">
+<div class="px-margin-lg max-w-6xl mx-auto mb-6 flex items-center justify-between">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">Kabar Terbaru</h3>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#">
+                    Lihat Semua <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+<div class="px-margin-lg overflow-x-auto hide-scrollbar pb-8">
+<div class="flex gap-6 w-max">
+<!-- News Card 1 -->
+<div class="w-[280px] bg-surface-card rounded-3xl shadow-tint border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="h-[160px] bg-surface-variant relative">
+<img class="w-full h-full object-cover" data-alt="A serene outdoor graduation ceremony at a modern Islamic school. Students wearing neat uniforms are smiling warmly. The setting is a lush green garden under a clear bright sky. Soft, warm sunlight illuminates the scene, emphasizing a calm, joyful, and organic modern aesthetic with sage and neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEviq_aBU3-Wyr-u8dzUpKeV3I8aTtXRDnQMs6YC3L8-rPBDh4yX1HfFTP7hM1kjCMy1IYI0imRP5aPoTpQJddXErOntH8mKNQaAc1bebsWO3ebDyJBD0aCRU4A_NTO_MpodBrqn6qBt7Vz7tTQ6FJWWCsBRYKN0xM-AlO4MYb4rNClCvTpmIuapiJxA6bOyEJ3JYpL6cRtuURQOevamjCUJZINnbcxaujqm8Vqfi4bd3GIOMjsUznsq7Glc6wKZJ5eCRMSVcPTDI"/>
+</div>
+<div class="p-5 flex flex-col flex-grow">
+<span class="text-xs font-label-md text-outline mb-2">12 Agustus 2024</span>
+<h4 class="font-body-md text-body-md font-bold text-on-surface mb-3 line-clamp-2">Pelepasan Santri Kelas Akhir Angkatan IX</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-2 mb-4 mt-auto">Alhamdulillah, telah terselenggara dengan khidmat acara pelepasan santri...</p>
+</div>
+</div>
+<!-- News Card 2 -->
+<div class="w-[280px] bg-surface-card rounded-3xl shadow-tint border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="h-[160px] bg-surface-variant relative">
+<img class="w-full h-full object-cover" data-alt="A modern computer laboratory in a bright, clean educational facility. Students are quietly focused on glowing screens. The room features light wood desks, minimalist white walls, and a calm, airy atmosphere. The lighting is soft and diffuse, highlighting a serene, tech-forward learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBibFoSrJXm55olL1wGCegNXPw-oJsdbUXhwjy4d3NxRSMuY6adBco-WKCyTeQCDtMDhU-4q0G3xODB8qxvyrpwsxhCjh-Q7CsAKRIFJyA4vOJtmB-TVSA0mi6r_bDMcl9qQNZibf8Hx7P-QWx3ruiUnNS4P705ORN1JxhZ9tBxR5Ct9VST_g1bN5lvcu2gezkHNSU6UiJahVqRAjbzmEQPAy5JkYDVUvaMjpP5OrodY_3cwxC5h5UNrUkaTmEMia5NFWulC1u7fz4"/>
+</div>
+<div class="p-5 flex flex-col flex-grow">
+<span class="text-xs font-label-md text-outline mb-2">05 Agustus 2024</span>
+<h4 class="font-body-md text-body-md font-bold text-on-surface mb-3 line-clamp-2">Peresmian Laboratorium Coding &amp; Robotik</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-2 mb-4 mt-auto">Dalam upaya menyongsong era Society 5.0, fasilitas lab baru telah diresmikan...</p>
+</div>
+</div>
+<!-- News Card 3 -->
+<div class="w-[280px] bg-surface-card rounded-3xl shadow-tint border border-outline-variant/30 overflow-hidden flex flex-col">
+<div class="h-[160px] bg-surface-variant relative flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-fixed-dim" style="font-size: 64px;">emoji_events</span>
+</div>
+<div class="p-5 flex flex-col flex-grow">
+<span class="text-xs font-label-md text-outline mb-2">28 Juli 2024</span>
+<h4 class="font-body-md text-body-md font-bold text-on-surface mb-3 line-clamp-2">Juara 1 MTQ Tingkat Provinsi</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm line-clamp-2 mb-4 mt-auto">Prestasi membanggakan kembali diraih oleh delegasi santri dalam ajang MTQ...</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Fixed CTA (Mobile Only for PPDB) -->
+<div class="fixed bottom-[96px] md:bottom-8 left-0 right-0 px-margin-lg z-40 md:hidden flex justify-center pointer-events-none">
+<a class="pointer-events-auto bg-secondary text-on-secondary font-button-text text-button-text rounded-full px-8 py-4 shadow-[0_8px_24px_rgba(143,76,48,0.3)] hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-2" href="#">
+            Daftar PPDB 2024
+            <span class="material-symbols-outlined" style="font-size: 20px;">how_to_reg</span>
+</a>
+</div>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 h-nav-height rounded-t-xl bg-surface dark:bg-surface-dim shadow-[0_-4px_12px_rgba(107,142,107,0.08)] flex justify-around items-center px-gutter-md pb-safe pb-2">
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-fixed text-on-primary-container dark:text-on-primary-fixed rounded-full px-5 py-1.5 transition-all scale-105 group" href="#">
+<span class="material-symbols-outlined fill text-xl mb-1">home</span>
+<span class="font-label-md text-[11px] leading-none">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high transition-colors rounded-xl group active:scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined text-xl mb-1 group-hover:text-primary transition-colors">info</span>
+<span class="font-label-md text-[11px] leading-none">Informasi</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high transition-colors rounded-xl group active:scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined text-xl mb-1 group-hover:text-primary transition-colors">dashboard_customize</span>
+<span class="font-label-md text-[11px] leading-none">PPDB</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high transition-colors rounded-xl group active:scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined text-xl mb-1 group-hover:text-primary transition-colors">person</span>
+<span class="font-label-md text-[11px] leading-none">Profil</span>
+</a>
+</nav>
+</body></html>

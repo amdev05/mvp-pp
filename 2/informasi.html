@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pusat Informasi - Soft &amp; Serene</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Quicksand:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#6B8E6B",
+            "background-light": "#F9FBF9",
+            "background-dark": "#112114",
+            "surface": "#FFFFFF",
+            "text-main": "#2D422D",
+            "muted": "#A8C2A8",
+            "accent": "#E08E6D"
+          },
+          fontFamily: {
+            "display": ["Nunito", "sans-serif"],
+            "body": ["Quicksand", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem", 
+            "lg": "1.5rem", 
+            "xl": "1.5rem", 
+            "full": "9999px"
+          },
+          boxShadow: {
+            "soft": "0 12px 32px rgba(107, 142, 107, 0.08)",
+            "softer": "0 2px 8px rgba(107, 142, 107, 0.04)"
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light font-body text-text-main antialiased selection:bg-primary selection:text-white">
+<!-- Mobile App Container -->
+<div class="mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-background-light shadow-2xl relative overflow-x-hidden">
+<!-- Top Header -->
+<header class="sticky top-0 z-20 flex items-center justify-between bg-background-light/90 px-6 py-4 backdrop-blur-md">
+<button aria-label="Kembali" class="flex h-10 w-10 items-center justify-center rounded-full bg-surface shadow-softer transition-transform active:scale-95">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-display text-xl font-bold text-text-main text-center flex-1 pr-10">Pusat Informasi</h1>
+</header>
+<!-- Tabs -->
+<nav class="sticky top-[72px] z-10 bg-background-light/95 backdrop-blur-sm border-b border-muted/20 px-4">
+<div class="flex gap-6 overflow-x-auto no-scrollbar pb-0">
+<button class="whitespace-nowrap border-b-[3px] border-primary px-2 pb-3 pt-2 font-display text-sm font-bold text-primary">Semua</button>
+<button class="whitespace-nowrap border-b-[3px] border-transparent px-2 pb-3 pt-2 font-display text-sm font-bold text-muted hover:text-text-main transition-colors">Berita</button>
+<button class="whitespace-nowrap border-b-[3px] border-transparent px-2 pb-3 pt-2 font-display text-sm font-bold text-muted hover:text-text-main transition-colors">Acara</button>
+<button class="whitespace-nowrap border-b-[3px] border-transparent px-2 pb-3 pt-2 font-display text-sm font-bold text-muted hover:text-text-main transition-colors">Pengumuman</button>
+</div>
+</nav>
+<!-- Content Feed -->
+<main class="flex-1 px-4 py-6 space-y-6 pb-32">
+<!-- Featured Card -->
+<article class="group cursor-pointer overflow-hidden rounded-xl bg-surface shadow-soft transition-all active:scale-[0.98]">
+<div class="relative h-48 w-full">
+<img alt="Pendaftaran Dibuka" class="absolute inset-0 h-full w-full object-cover" data-alt="A warm, inviting exterior shot of a modern Islamic boarding school (Pesantren) bathed in soft golden hour sunlight. The architecture features smooth, rounded forms and soft sage green accents. Students in neat uniforms are visible in the distance walking peacefully. The lighting is high-key and serene, conveying a sense of trust and modern education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZq893IUYkZ1NSlo0fpaZpK91x1lmeJyJ8PmOANj-0UefEK_wfWxDXfAdOLLLEC9zgUy_KRddhcXDQAqlr0918RD33SyHqCZeEFMh59cwbQ7i1d3Z_xwfRrhkPidtTmBpvdNB_UjD6RKRMMSMROwtwkFg6NyaignQCiVOucxr06XPq8ekOR_A_2mhH3sT-a7uaf0ZjLRkJcRhXTI2paYvdF4iiE7ERbpSJ_bBf2Cga5E9eJrxnPpBenD1JkcmW0luslNCXB_ytaVo"/>
+<div class="absolute left-4 top-4 rounded-full bg-accent px-3 py-1 text-xs font-bold text-white shadow-md">Terbaru</div>
+</div>
+<div class="p-5">
+<div class="mb-2 flex items-center gap-2">
+<span class="rounded bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">Pengumuman</span>
+<span class="text-xs font-medium text-muted">12 Okt 2023</span>
+</div>
+<h2 class="mb-2 font-display text-lg font-bold leading-tight text-text-main">Pendaftaran Gelombang 1 Dibuka!</h2>
+<p class="text-sm font-medium text-text-main/80 line-clamp-2">Segera daftar dan jadilah bagian dari keluarga besar Pesantren Soft &amp; Serene. Kuota terbatas untuk tahun ajaran ini.</p>
+</div>
+</article>
+<!-- Standard Card 1 -->
+<article class="flex cursor-pointer items-stretch justify-between gap-4 rounded-xl bg-surface p-4 shadow-softer transition-all active:scale-[0.98]">
+<div class="flex flex-[2_2_0px] flex-col justify-center gap-2">
+<div class="flex items-center gap-2">
+<span class="rounded bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">Acara</span>
+<span class="text-xs font-medium text-muted">10 Okt 2023</span>
+</div>
+<h3 class="font-display text-base font-bold leading-tight text-text-main">Kajian Mingguan: Menjaga Hati di Era Digital</h3>
+</div>
+<div class="h-24 w-24 flex-none overflow-hidden rounded-lg">
+<img alt="Kajian Mingguan" class="h-full w-full object-cover" data-alt="A tranquil interior scene of a modern mosque or prayer hall with soft, diffused light streaming through large rounded windows. A speaker sits at the front, creating a warm and engaging atmosphere. The color palette is composed of soft sage greens, warm off-whites, and natural wood tones. The mood is mindful and deeply calming." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVu-Sj_CgW3tGqzSXvkzhGVKbg6I-0NAD40LFtxJpQH6sVIQgrlSxMT_lPDA2h2GQtb5L_TQhyCaRkaeFPhQ8G3dChY2OIWnjswqE4lJKuSNthkH6wkeJDemPtHeoS6dsuE9yV-226GMGTXSZPkDE9T8h8Wy4qhNKBz6iIEZoOYJiwfMoa46sxn_bc2kruzF_STVPQyAyU0nBPfEyr3kvq5beJrxOG3rL237snJkBeetY-8MhnVNNb3Ddx-mlZ7GberxQWnWgpS9Y"/>
+</div>
+</article>
+<!-- Standard Card 2 -->
+<article class="flex cursor-pointer items-stretch justify-between gap-4 rounded-xl bg-surface p-4 shadow-softer transition-all active:scale-[0.98]">
+<div class="flex flex-[2_2_0px] flex-col justify-center gap-2">
+<div class="flex items-center gap-2">
+<span class="rounded bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">Berita</span>
+<span class="text-xs font-medium text-muted">05 Okt 2023</span>
+</div>
+<h3 class="font-display text-base font-bold leading-tight text-text-main">Prestasi Santri di Olimpiade Sains Nasional</h3>
+</div>
+<div class="h-24 w-24 flex-none overflow-hidden rounded-lg">
+<img alt="Prestasi Santri" class="h-full w-full object-cover" data-alt="A medium shot of a smiling student in a neat, modern uniform holding a shiny medal. The background is a gently blurred, bright academic setting with sage green elements. The lighting is soft and flattering, highlighting the student's joyful expression. The overall aesthetic is proud, optimistic, and warm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5vCt0_vjhxgTrtRxlmJIRnYh3JaiYB7rChJSQo0zf19EXBBajdjsXfQza53tbDXwz6FbgbCHbAgPb7iFaINmWZPxO69Pb8IkaeDK8ZQcSoThx7iGYUlnbKTQgfTHt77B0V_QSrrI7AEFqIGOnZiT-z_oF3Dhn4miHtItpwllKJx-D2qR9QvnbSBbc06VMoF4tsHPRQdT3HeAst6jGBUXkf8Ym2tNQ4TkQbRMg_4bitiUdlm3BWjEWp707Pf_p-r_lmpKKArDUfjs"/>
+</div>
+</article>
+</main>
+<!-- Bottom Navigation Bar (Shared Component strictly applied) -->
+<div class="fixed bottom-0 left-0 right-0 z-50 mx-auto w-full max-w-md">
+<div class="flex gap-2 border-t border-muted/20 bg-surface px-4 pb-6 pt-3 shadow-[0_-4px_24px_rgba(107,142,107,0.06)] rounded-t-3xl">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-muted transition-colors hover:text-primary active:scale-95" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">home</span>
+</div>
+<p class="text-[11px] font-bold leading-normal tracking-[0.015em]">Beranda</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary transition-colors hover:text-primary active:scale-95" href="#">
+<div class="flex h-8 w-16 items-center justify-center rounded-full bg-background-light">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">article</span>
+</div>
+<p class="text-[11px] font-bold leading-normal tracking-[0.015em]">Informasi</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-muted transition-colors hover:text-primary active:scale-95" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">help</span>
+</div>
+<p class="text-[11px] font-bold leading-normal tracking-[0.015em]">FAQ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-muted transition-colors hover:text-primary active:scale-95" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">person</span>
+</div>
+<p class="text-[11px] font-bold leading-normal tracking-[0.015em]">Akun</p>
+</a>
+</div>
+</div>
+</div>
+<style>
+    /* Hide scrollbar for tabs */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+    }
+  </style>
+</body></html>

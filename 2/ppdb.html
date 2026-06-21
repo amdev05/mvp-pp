@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pesantren Digital - Dashboard PPDB</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#0a200f",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#4a624c",
+                        "on-secondary-fixed": "#370e00",
+                        "outline-variant": "#c2c8be",
+                        "on-background": "#0c200e",
+                        "on-surface": "#0c200e",
+                        "on-secondary": "#ffffff",
+                        "surface-card": "#FFFFFF",
+                        "secondary-container": "#fda684",
+                        "on-secondary-container": "#773a1f",
+                        "outline": "#737970",
+                        "surface-tint": "#456646",
+                        "error-soft": "#FFF0F0",
+                        "tertiary-fixed-dim": "#b3cdb3",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#d0e9cc",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#d0e9cc",
+                        "surface-dim": "#c8e1c4",
+                        "on-primary-fixed-variant": "#2e4e30",
+                        "surface-container-high": "#d6efd1",
+                        "surface-container": "#dbf5d7",
+                        "on-tertiary-fixed-variant": "#354c38",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdbce",
+                        "on-primary": "#ffffff",
+                        "background-canvas": "#F9FBF9",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#72351b",
+                        "on-primary-container": "#f7fff2",
+                        "inverse-surface": "#213521",
+                        "on-tertiary-container": "#f7fff3",
+                        "background": "#ebffe6",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#cfeace",
+                        "error-base": "#D35F5F",
+                        "secondary": "#8f4c30",
+                        "on-primary-fixed": "#012108",
+                        "inverse-primary": "#abd0a9",
+                        "inverse-on-surface": "#def8da",
+                        "surface": "#ebffe6",
+                        "surface-bright": "#ebffe6",
+                        "primary-fixed": "#c6edc4",
+                        "secondary-fixed-dim": "#ffb598",
+                        "surface-container-low": "#e1fbdc",
+                        "shadow-tint": "rgba(107, 142, 107, 0.08)",
+                        "primary": "#436444",
+                        "on-surface-variant": "#424841",
+                        "tertiary-container": "#627b64",
+                        "primary-container": "#5b7d5b",
+                        "primary-fixed-dim": "#abd0a9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-lg": "24px",
+                        "tap-target": "48px",
+                        "unit": "8px",
+                        "fab-size": "56px",
+                        "gutter-md": "16px",
+                        "nav-height": "80px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Quicksand"],
+                        "headline-xl": ["Nunito Sans"],
+                        "label-md": ["Quicksand"],
+                        "headline-lg-mobile": ["Nunito Sans"],
+                        "headline-lg": ["Nunito Sans"],
+                        "button-text": ["Nunito Sans"],
+                        "body-lg": ["Quicksand"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "headline-xl": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["22px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "headline-lg": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "button-text": ["16px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Progress Ring Animation */
+        .progress-ring__circle {
+            transition: stroke-dashoffset 1s ease-in-out;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-canvas text-on-background font-body-md min-h-screen pb-nav-height flex flex-col md:flex-row">
+<!-- TopAppBar (Mobile) -->
+<header class="md:hidden fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-tint transition-all duration-300 ease-in-out flex items-center justify-between px-margin-lg h-nav-height bg-surface dark:bg-surface-dim">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-all duration-300 ease-in-out cursor-pointer" data-icon="spa" data-weight="fill">spa</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary-fixed-dim">Pesantren Digital</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high flex-shrink-0 cursor-pointer hover:opacity-80 transition-all duration-300 ease-in-out">
+<img alt="Profile avatar" class="w-full h-full object-cover" data-alt="A close up, serene portrait of a smiling student in soft, warm lighting, representing a welcoming digital profile. The image uses a soft, organic modern aesthetic with muted sage greens and gentle highlights, conveying a calm and nurturing environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFOIvOStTGUTrmjl6T4daW9fdK45PZ9MVhq5zL3MVbM7bT1I8uBsMLfZizgw8WFTvrlfKMdMJ_9BlqvHfsgKUPREAAaLrd_wqNivFMZqwQU7J2HrFqz_9XxRYOa0HP9z_p1BOaqeg85qkT70stiFntJoc97He86ZqeHCHvnrKpt7B8RqCwAOvkJYc7SGIQ65Bx6eLff0rLVE2Ao9LXIk0CCFGc1ROH1HXAT2Qa9NU0T5LNl3xbl7E9lvRfgtEMLMl2dGoZ2u2EDHg"/>
+</div>
+</header>
+<!-- NavigationDrawer (Desktop) -->
+<aside class="hidden md:flex flex-col py-margin-lg space-y-2 bg-surface-container-lowest dark:bg-surface-container-low h-full w-80 rounded-r-xl overflow-hidden shadow-xl fixed left-0 top-0 z-40 bg-surface-container-lowest dark:bg-surface-container-low text-primary dark:text-primary-fixed-dim font-body-md text-body-md">
+<div class="px-margin-lg mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="spa" data-weight="fill">spa</span>
+<h1 class="font-headline-lg text-headline-lg text-primary">Pesantren Digital</h1>
+</div>
+<div class="px-margin-lg mb-8">
+<div class="flex items-center gap-4 p-4 rounded-[24px] bg-surface-container-high">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close up, serene portrait of a smiling student in soft, warm lighting, representing a welcoming digital profile. The image uses a soft, organic modern aesthetic with muted sage greens and gentle highlights, conveying a calm and nurturing environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_uKQoDSPe63RpjfJdEfMLyvDENACZMRMR1q9CoB7QxbBbC3vuDF2m04VpSiZxmHhpi59MJ8MBBwKToHsECEP9YjucpCpAQM_pujq4aoxJGQZTcFQ8tlMBaI8O24uM-IQSu1f2clhnaqYH2qatunZoPUDhp1apX-Q4l9l6qdKuiZkgNU_4eXrcfEJSwJ_-SjfYO8MtuSFNEdaSeZ93MuZEv7gjILjQUbYxrMrEfki8xG1-1CYnXcnnMHtUqzHdRM5oGJab2Rjt9aY"/>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">Calon Santri</div>
+<div class="text-on-surface-variant text-sm">Pendaftaran 2024</div>
+<div class="text-primary text-xs mt-1 font-bold">Status: Aktif</div>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-full mx-2 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+                Kurikulum
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-full mx-2 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="apartment">apartment</span>
+                Fasilitas
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container font-bold rounded-full mx-2 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="app_registration">app_registration</span>
+                Pendaftaran
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-full mx-2 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+                Kontak
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-full mx-2 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                Bantuan
+            </a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-80 pt-[100px] md:pt-margin-lg px-margin-lg max-w-4xl mx-auto w-full">
+<!-- Welcome Section -->
+<section class="mb-10">
+<h2 class="font-headline-xl text-headline-xl text-on-background mb-2">Assalamu'alaikum,</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Mari selesaikan proses pendaftaranmu. Langkah kecil menuju masa depan yang cerah.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Progress Card (Spans 12 cols on mobile, 5 on desktop) -->
+<div class="col-span-1 md:col-span-5 bg-surface-card rounded-[32px] p-8 shadow-tint flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-surface-container-highest rounded-bl-[100px] opacity-20"></div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-6 w-full text-center">Progress Pendaftaran</h3>
+<div class="relative w-48 h-48 mb-4">
+<svg class="w-full h-full" viewbox="0 0 100 100">
+<!-- Track -->
+<circle class="text-surface-container-high stroke-current" cx="50" cy="50" fill="transparent" r="40" stroke-width="8"></circle>
+<!-- Progress (30%) -->
+<circle class="text-secondary stroke-current progress-ring__circle" cx="50" cy="50" fill="transparent" r="40" stroke-dasharray="251.2" stroke-dashoffset="175.84" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline-xl text-headline-xl text-primary">30%</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Selesai</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-center text-on-surface-variant mt-4">2 dari 6 tahapan wajib telah dilengkapi.</p>
+</div>
+<!-- Action Menu Vertical (Spans 12 cols on mobile, 7 on desktop) -->
+<div class="col-span-1 md:col-span-7 flex flex-col gap-4">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background mb-2">Kelengkapan Berkas</h3>
+<!-- Task Item: Completed -->
+<div class="bg-surface-container-low rounded-[24px] p-5 flex items-center gap-4 transition-transform hover:-translate-y-1 duration-300 cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="check" data-weight="fill">check</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-lg text-body-lg text-on-surface">Data Diri Calon Santri</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Formulir dasar telah diisi.</p>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="edit">edit</span>
+</div>
+</div>
+<!-- Task Item: Completed -->
+<div class="bg-surface-container-low rounded-[24px] p-5 flex items-center gap-4 transition-transform hover:-translate-y-1 duration-300 cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="check" data-weight="fill">check</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-lg text-body-lg text-on-surface">Data Orang Tua / Wali</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Informasi kontak telah disimpan.</p>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="edit">edit</span>
+</div>
+</div>
+<!-- Task Item: Pending (Active Action) -->
+<div class="bg-surface-card rounded-[24px] p-5 flex items-center gap-4 shadow-tint border border-outline-variant transition-transform hover:-translate-y-1 duration-300 cursor-pointer relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-lg text-body-lg text-on-surface">Upload Dokumen Pendukung</h4>
+<p class="font-body-md text-body-md text-error-base text-sm mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="error">error</span>
+                            Belum diisi
+                        </p>
+</div>
+<button class="bg-secondary text-on-secondary font-button-text text-button-text px-6 py-3 rounded-full hover:scale-95 transition-transform duration-150 shadow-md">
+                        Mulai
+                    </button>
+</div>
+<!-- Task Item: Locked -->
+<div class="bg-background-canvas rounded-[24px] p-5 flex items-center gap-4 border border-outline-variant/50 opacity-60">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-outline" data-icon="lock">lock</span>
+</div>
+<div class="flex-1">
+<h4 class="font-body-lg text-body-lg text-outline">Pembayaran Biaya Pendaftaran</h4>
+<p class="font-body-md text-body-md text-outline text-sm">Lengkapi tahap sebelumnya untuk membuka.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 h-nav-height rounded-t-xl bg-surface dark:bg-surface-dim text-primary dark:text-primary-fixed-dim font-label-md text-label-md bg-surface dark:bg-surface-dim shadow-[0_-4px_12px_rgba(107,142,107,0.08)] shadow-lg flex justify-around items-center px-gutter-md pb-safe pb-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high transition-colors Active: scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span>Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high transition-colors Active: scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="info">info</span>
+<span>Informasi</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-fixed text-on-primary-container dark:text-on-primary-fixed rounded-full px-5 py-1.5 transition-all scale-105 hover:bg-surface-container-high transition-colors Active: scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard_customize" data-weight="fill">dashboard_customize</span>
+<span>PPDB</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline p-2 hover:bg-surface-container-high transition-colors Active: scale-95 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span>Profil</span>
+</a>
+</nav>
+</body></html>

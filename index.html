@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>The Sanctuary - Beranda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ed89f",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221d",
+                        "surface": "#F9FAFB",
+                        "text-main": "#111827",
+                        "text-muted": "#6B7280",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                    boxShadow: {
+                        'glass': '0 4px 30px rgba(0, 0, 0, 0.05)',
+                        'premium': '0 10px 40px -10px rgba(14, 216, 159, 0.15)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        
+        .hero-overlay {
+            background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.4) 100%);
+        }
+        
+        /* Hide scrollbar for horizontal scroll but keep functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-white text-text-main overflow-x-hidden min-h-screen">
+<!-- Floating Navigation -->
+<nav class="fixed top-4 left-4 right-4 z-50 rounded-lg glass-nav shadow-glass px-5 py-4 flex items-center justify-between transition-all duration-300 border border-white/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">mosque</span>
+<span class="font-bold text-lg tracking-tight">The Sanctuary</span>
+</div>
+<button class="flex items-center justify-center p-1 rounded-full text-text-main hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full h-[884px] flex flex-col justify-end pb-10 bg-gray-200 animate-pulse" id="hero-container">
+<!-- High-fidelity background image that replaces the pulse when loaded -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-1000" data-alt="A breathtaking, cinematic low-angle shot of a highly modern, minimalist Islamic boarding school building at golden hour. The architecture features clean lines, expansive glass windows reflecting the warm sunlight, and subtle geometric patterns integrated into the white facade. Lush, manicured emerald green landscaping surrounds the structure. The lighting is soft and inviting, emphasizing a premium, serene, and forward-thinking educational environment." id="hero-image" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3SajPlvrLQQswIGOB6ZdgPv-hm1digxbl7gsQEKiWCbReZyyOaj_pzepODJVzMISIQF2g1mLAHE-VStbLvpjrSvbc82tQlNSpWJO7n22bO8XDfCbf1dKqZrVI6G-oIV3nDncUeh8e-DzwJzAA5tykJ7Olkl4H-FrVQ4LZRdakhxz6dDtb3zswQnyD9hbS7y3hqe0iaPEnrCLZ4PjyjpH7HZkKbF1s6VQ352vuTHPBmmjpqhvwBy6U9zEVvD4q1m5fqsGGkPynSDo')">
+</div>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 hero-overlay"></div>
+<!-- Content -->
+<div class="relative z-10 px-6 flex flex-col items-center text-center gap-6 mt-auto">
+<div class="space-y-3">
+<h1 class="text-white text-4xl md:text-5xl font-bold leading-tight tracking-tight drop-shadow-md">
+                    Masa Depan<br>Generasi Qur'ani
+                </h1>
+<p class="text-white/90 text-base md:text-lg font-medium max-w-sm mx-auto drop-shadow">
+                    Membangun generasi unggul dengan perpaduan nilai spiritual dan peradaban modern.
+                </p>
+</div>
+<!-- CTA Button -->
+<button class="mt-4 bg-primary text-white font-bold text-base px-8 py-4 rounded-lg shadow-premium w-full max-w-[320px] flex items-center justify-center gap-2 hover:bg-[#0bc28e] transition-all transform hover:scale-[1.02] active:scale-95">
+<span>Penerimaan 2024</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</div>
+</header>
+<!-- Educational Pillars Section -->
+<section class="py-16 px-0 bg-white">
+<div class="px-6 mb-6 flex justify-between items-end">
+<div>
+<span class="text-primary font-semibold text-sm tracking-wider uppercase mb-1 block">Filosofi Kami</span>
+<h2 class="text-2xl font-bold text-text-main">Pilar Pendidikan</h2>
+</div>
+</div>
+<!-- Horizontal Scroll Cards -->
+<div class="flex overflow-x-auto no-scrollbar gap-5 px-6 pb-8 snap-x snap-mandatory">
+<!-- Card 1: Tahfidz -->
+<div class="snap-center shrink-0 w-[280px] bg-surface rounded-lg p-6 border border-gray-100 flex flex-col gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<div>
+<h3 class="font-bold text-xl mb-2 text-text-main">Tahfidz Qur'an</h3>
+<p class="text-text-muted text-sm leading-relaxed">
+                        Metodologi hafalan mutakhir yang disesuaikan dengan kapasitas kognitif setiap santri.
+                    </p>
+</div>
+</div>
+<!-- Card 2: Adab -->
+<div class="snap-center shrink-0 w-[280px] bg-surface rounded-lg p-6 border border-gray-100 flex flex-col gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">self_improvement</span>
+</div>
+<div>
+<h3 class="font-bold text-xl mb-2 text-text-main">Adab &amp; Akhlaq</h3>
+<p class="text-text-muted text-sm leading-relaxed">
+                        Penanaman karakter Islami yang kuat sebagai pondasi interaksi sosial dan profesional.
+                    </p>
+</div>
+</div>
+<!-- Card 3: Sains -->
+<div class="snap-center shrink-0 w-[280px] bg-surface rounded-lg p-6 border border-gray-100 flex flex-col gap-4 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">science</span>
+</div>
+<div>
+<h3 class="font-bold text-xl mb-2 text-text-main">Sains &amp; Teknologi</h3>
+<p class="text-text-muted text-sm leading-relaxed">
+                        Kurikulum STEM terintegrasi untuk mempersiapkan pemimpin inovatif masa depan.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<script>
+        // Simple script to remove pulse animation once background is "loaded"
+        // In a real scenario, this would wait for the actual image load event
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroContainer = document.getElementById('hero-container');
+            const heroImage = document.getElementById('hero-image');
+            
+            // Simulate image load delay
+            setTimeout(() => {
+                heroContainer.classList.remove('animate-pulse');
+                heroContainer.classList.remove('bg-gray-200');
+            }, 500);
+        });
+    </script>
+</body></html>

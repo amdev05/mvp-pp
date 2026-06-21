@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Formulir Pendaftaran - Al-Azhar Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#151d19",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#0d1512",
+                        "on-secondary-fixed": "#281800",
+                        "outline-variant": "#c1c8c2",
+                        "on-background": "#1a1c1b",
+                        "on-surface": "#1a1c1b",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#fddaac",
+                        "on-secondary-container": "#785e39",
+                        "outline": "#727973",
+                        "surface-tint": "#436653",
+                        "tertiary-fixed-dim": "#c0c9c2",
+                        "antique-gold": "#C8A97E",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e3e2e0",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e3e2e0",
+                        "surface-dim": "#dadad8",
+                        "on-primary-fixed-variant": "#2b4e3d",
+                        "surface-container-high": "#e9e8e6",
+                        "surface-container": "#efeeec",
+                        "on-tertiary-fixed-variant": "#404944",
+                        "error-deep": "#5C1C16",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffddb0",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#594320",
+                        "on-primary-container": "#739783",
+                        "inverse-surface": "#2f3130",
+                        "charcoal": "#1A1C19",
+                        "on-tertiary-container": "#88918c",
+                        "background": "#faf9f7",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#dce5de",
+                        "secondary": "#735a36",
+                        "on-primary-fixed": "#002113",
+                        "alabaster": "#F9F8F6",
+                        "inverse-primary": "#a9cfb9",
+                        "divider-grey": "#E4E7E5",
+                        "inverse-on-surface": "#f1f1ef",
+                        "sage-grey": "#8D9690",
+                        "surface": "#faf9f7",
+                        "surface-bright": "#faf9f7",
+                        "primary-fixed": "#c5ebd4",
+                        "error-vibrant": "#D32F2F",
+                        "secondary-fixed-dim": "#e2c195",
+                        "surface-container-low": "#f4f3f1",
+                        "emerald-night": "#0A2E1F",
+                        "primary": "#00180d",
+                        "on-surface-variant": "#414844",
+                        "tertiary-container": "#222a26",
+                        "primary-container": "#0a2e1f",
+                        "primary-fixed-dim": "#a9cfb9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-tablet": "48px",
+                        "base": "4px",
+                        "gutter-v": "24px",
+                        "nav-height": "64px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["DM Sans"],
+                        "body-lg": ["DM Sans"],
+                        "button": ["DM Sans"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["DM Sans"],
+                        "section-title": ["Playfair Display"],
+                        "input-text": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "button": ["14px", { "lineHeight": "1.0", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["28px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["15px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "section-title": ["28px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "input-text": ["16px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "headline-xl": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #faf9f7; }
+        
+        /* Form Field Styles */
+        .classic-input {
+            border: none;
+            border-bottom: 1px solid #1A1C19;
+            background-color: transparent;
+            padding: 8px 0;
+            width: 100%;
+            transition: border-color 0.3s ease, border-width 0.3s ease;
+        }
+        .classic-input:focus {
+            outline: none;
+            border-bottom: 2px solid #C8A97E;
+            box-shadow: none;
+        }
+        .classic-input::placeholder {
+            color: #8D9690;
+        }
+
+        /* Step Transitions */
+        .step-content {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.4s ease-in-out;
+        }
+        .step-content.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Timeline Indicator */
+        .timeline-line {
+            position: absolute;
+            top: 12px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background-color: #E4E7E5;
+            z-index: 0;
+        }
+        .timeline-progress {
+            position: absolute;
+            top: 12px;
+            left: 0;
+            height: 1px;
+            background-color: #0A2E1F;
+            z-index: 1;
+            transition: width 0.4s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface antialiased bg-alabaster min-h-screen flex flex-col items-center pt-20 pb-12 px-margin-mobile md:px-margin-tablet">
+<!-- Header / Brand Anchor -->
+<header class="w-full max-w-3xl mb-12 text-center">
+<h1 class="font-headline-xl text-headline-xl italic text-emerald-night mb-2">Formulir Pendaftaran</h1>
+<p class="font-body-lg text-body-lg text-sage-grey">Al-Azhar Academy</p>
+</header>
+<!-- Main Form Container -->
+<main class="w-full max-w-3xl bg-surface-container-lowest rounded shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-divider-grey p-8 md:p-12 relative overflow-hidden">
+<!-- Progress Indicator -->
+<div class="relative mb-12">
+<div class="timeline-line"></div>
+<div class="timeline-progress" id="progressBar" style="width: 0%;"></div>
+<div class="flex justify-between relative z-10">
+<!-- Step 1 Indicator -->
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-emerald-night text-on-primary flex items-center justify-center font-label-sm text-label-sm mb-2 transition-colors duration-300" id="indicator-1">1</div>
+<span class="font-label-sm text-label-sm text-emerald-night uppercase tracking-wider">Data Diri</span>
+</div>
+<!-- Step 2 Indicator -->
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-variant text-sage-grey flex items-center justify-center font-label-sm text-label-sm mb-2 transition-colors duration-300" id="indicator-2">2</div>
+<span class="font-label-sm text-label-sm text-sage-grey uppercase tracking-wider" id="label-2">Orang Tua</span>
+</div>
+<!-- Step 3 Indicator -->
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-variant text-sage-grey flex items-center justify-center font-label-sm text-label-sm mb-2 transition-colors duration-300" id="indicator-3">3</div>
+<span class="font-label-sm text-label-sm text-sage-grey uppercase tracking-wider" id="label-3">Akademik</span>
+</div>
+</div>
+</div>
+<form id="registrationForm" onsubmit="event.preventDefault();">
+<!-- STEP 1: Data Diri -->
+<div class="step-content active" id="step-1">
+<div class="mb-8">
+<h2 class="font-section-title text-section-title italic text-emerald-night mb-2">Identitas Santri</h2>
+<div class="h-0.5 bg-antique-gold w-10 mb-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-v">
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="namaLengkap">Nama Lengkap</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="namaLengkap" placeholder="Sesuai Akta Kelahiran" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="nik">NIK / No. Paspor</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="nik" placeholder="Nomor Induk Kependudukan" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="tempatLahir">Tempat Lahir</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="tempatLahir" placeholder="Kota/Kabupaten" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="tanggalLahir">Tanggal Lahir</label>
+<input class="classic-input font-input-text text-input-text text-charcoal text-sage-grey" id="tanggalLahir" type="date"/>
+</div>
+<div class="flex flex-col md:col-span-2">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="alamat">Alamat Lengkap</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="alamat" placeholder="Jalan, RT/RW, Kelurahan, Kecamatan" type="text"/>
+</div>
+</div>
+</div>
+<!-- STEP 2: Orang Tua -->
+<div class="step-content" id="step-2">
+<div class="mb-8">
+<h2 class="font-section-title text-section-title italic text-emerald-night mb-2">Data Orang Tua / Wali</h2>
+<div class="h-0.5 bg-antique-gold w-10 mb-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-v">
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="namaAyah">Nama Ayah</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="namaAyah" placeholder="Nama Lengkap Ayah" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="pekerjaanAyah">Pekerjaan Ayah</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="pekerjaanAyah" placeholder="Profesi saat ini" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="namaIbu">Nama Ibu</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="namaIbu" placeholder="Nama Lengkap Ibu" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="kontakOrtu">Nomor Telepon / WhatsApp</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="kontakOrtu" placeholder="+62 xxxx xxxx" type="tel"/>
+</div>
+</div>
+</div>
+<!-- STEP 3: Akademik -->
+<div class="step-content" id="step-3">
+<div class="mb-8">
+<h2 class="font-section-title text-section-title italic text-emerald-night mb-2">Riwayat Akademik</h2>
+<div class="h-0.5 bg-antique-gold w-10 mb-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-v">
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="asalSekolah">Asal Sekolah</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="asalSekolah" placeholder="Nama Sekolah Sebelumnya" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="npsn">NPSN Asal Sekolah</label>
+<input class="classic-input font-input-text text-input-text text-charcoal" id="npsn" placeholder="Nomor Pokok Sekolah Nasional" type="text"/>
+</div>
+<div class="flex flex-col md:col-span-2">
+<label class="font-label-sm text-label-sm uppercase text-charcoal mb-1" for="programPilihan">Program Pilihan</label>
+<select class="classic-input font-input-text text-input-text text-charcoal appearance-none bg-transparent" id="programPilihan">
+<option class="text-sage-grey" disabled="" selected="" value="">Pilih Program Studi</option>
+<option value="tahfidz">Tahfidz Reguler</option>
+<option value="sains">Sains &amp; Teknologi</option>
+<option value="internasional">Program Internasional</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Navigation Buttons -->
+<div class="flex justify-between mt-12 pt-6 border-t border-divider-grey">
+<button class="invisible px-6 py-3 font-button text-button text-emerald-night hover:text-antique-gold transition-colors duration-200" id="prevBtn" onclick="nextPrev(-1)" type="button">
+<span class="material-symbols-outlined align-middle mr-2 text-sm">arrow_back</span>Kembali
+                </button>
+<button class="px-8 py-3 bg-emerald-night text-on-primary font-button text-button rounded hover:bg-tertiary transition-colors duration-200 active:scale-95" id="nextBtn" onclick="nextPrev(1)" type="button">
+                    Selanjutnya<span class="material-symbols-outlined align-middle ml-2 text-sm">arrow_forward</span>
+</button>
+</div>
+</form>
+</main>
+<script>
+        let currentTab = 0;
+        showTab(currentTab);
+
+        function showTab(n) {
+            let x = document.getElementsByClassName("step-content");
+            x[n].classList.add("active");
+            
+            // Buttons logic
+            if (n == 0) {
+                document.getElementById("prevBtn").classList.add("invisible");
+            } else {
+                document.getElementById("prevBtn").classList.remove("invisible");
+            }
+            if (n == (x.length - 1)) {
+                document.getElementById("nextBtn").innerHTML = "Kirim Formulir<span class='material-symbols-outlined align-middle ml-2 text-sm'>check_circle</span>";
+                document.getElementById("nextBtn").classList.replace("bg-emerald-night", "bg-antique-gold");
+                document.getElementById("nextBtn").classList.replace("text-on-primary", "text-emerald-night");
+            } else {
+                document.getElementById("nextBtn").innerHTML = "Selanjutnya<span class='material-symbols-outlined align-middle ml-2 text-sm'>arrow_forward</span>";
+                document.getElementById("nextBtn").classList.replace("bg-antique-gold", "bg-emerald-night");
+                document.getElementById("nextBtn").classList.replace("text-emerald-night", "text-on-primary");
+            }
+            
+            updateProgress(n);
+        }
+
+        function nextPrev(n) {
+            let x = document.getElementsByClassName("step-content");
+            
+            // If going forward and invalid, stop. (Validation omitted for simplicity, assume true)
+            // if (n == 1 && !validateForm()) return false;
+            
+            x[currentTab].classList.remove("active");
+            currentTab = currentTab + n;
+            
+            if (currentTab >= x.length) {
+                // Form submission logic here
+                alert("Formulir berhasil dikirim!");
+                currentTab = currentTab - n; // stay on last tab for demo
+                x[currentTab].classList.add("active");
+                return false;
+            }
+            
+            showTab(currentTab);
+        }
+
+        function updateProgress(n) {
+            // Update progress bar width
+            let progress = (n / 2) * 100;
+            document.getElementById("progressBar").style.width = progress + "%";
+
+            // Update indicators
+            for (let i = 1; i <= 3; i++) {
+                let indicator = document.getElementById("indicator-" + i);
+                let label = document.getElementById("label-" + i);
+                
+                if (i <= n + 1) {
+                    indicator.classList.remove("bg-surface-variant", "text-sage-grey");
+                    indicator.classList.add("bg-emerald-night", "text-on-primary");
+                    if(label) {
+                        label.classList.remove("text-sage-grey");
+                        label.classList.add("text-emerald-night");
+                    }
+                } else {
+                    indicator.classList.add("bg-surface-variant", "text-sage-grey");
+                    indicator.classList.remove("bg-emerald-night", "text-on-primary");
+                    if(label) {
+                        label.classList.add("text-sage-grey");
+                        label.classList.remove("text-emerald-night");
+                    }
+                }
+            }
+        }
+    </script>
+</body></html>

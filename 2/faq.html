@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PPDB FAQ</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Quicksand:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#6B8E6B",
+              "background-light": "#F9FBF9",
+              "background-dark": "#2D422D",
+              "surface": "#FFFFFF",
+              "muted": "#A8C2A8",
+              "accent": "#E08E6D"
+            },
+            fontFamily: {
+              "display": ["Nunito", "sans-serif"],
+              "body": ["Quicksand", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "1rem", 
+              "lg": "24px", 
+              "xl": "3rem", 
+              "full": "9999px"
+            },
+            boxShadow: {
+              'soft': '0 12px 32px rgba(107, 142, 107, 0.08)',
+              'fab': '0 8px 16px rgba(107, 142, 107, 0.2)'
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] summary ~ * {
+            animation: slideDown 0.3s ease-in-out;
+        }
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+<!-- Alpine.js for interactions -->
+<script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-background-dark font-body min-h-screen flex flex-col relative pb-24">
+<!-- Sticky Header & Search -->
+<header class="sticky top-0 z-10 bg-background-light/90 backdrop-blur-md px-4 py-4 pt-8">
+<h1 class="font-display text-2xl font-bold text-background-dark mb-4 text-center">Pusat Bantuan</h1>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-muted">search</span>
+<input class="w-full bg-surface border-none shadow-soft rounded-full py-4 pl-12 pr-4 text-background-dark placeholder:text-muted font-body focus:ring-2 focus:ring-primary/50 transition-shadow" placeholder="Cari info pendaftaran..." type="text"/>
+</div>
+</header>
+<!-- Main Content: FAQ List -->
+<main class="flex-1 px-4 py-2 space-y-4">
+<!-- Accordion Item 1 -->
+<details class="bg-surface rounded-lg shadow-soft group" open="">
+<summary class="flex items-center justify-between p-4 cursor-pointer">
+<h2 class="font-display font-bold text-background-dark text-base pr-4">Apa saja syarat pendaftaran santri baru?</h2>
+<span class="material-symbols-outlined text-muted transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-background-dark/80 font-body text-sm leading-relaxed">
+                Syarat pendaftaran meliputi fotokopi KK, Akte Kelahiran, pas foto, dan surat keterangan sehat dari dokter. Dokumen dapat diunggah langsung melalui aplikasi saat mengisi formulir.
+            </div>
+</details>
+<!-- Accordion Item 2 -->
+<details class="bg-surface rounded-lg shadow-soft group">
+<summary class="flex items-center justify-between p-4 cursor-pointer">
+<h2 class="font-display font-bold text-background-dark text-base pr-4">Berapa rincian biaya masuk pesantren?</h2>
+<span class="material-symbols-outlined text-muted transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-background-dark/80 font-body text-sm leading-relaxed">
+                Biaya masuk mencakup uang pangkal, seragam, kitab, dan SPP bulan pertama. Rincian lengkap dapat diunduh pada menu 'Pusat Informasi' atau saat tahap pembayaran.
+            </div>
+</details>
+<!-- Accordion Item 3 -->
+<details class="bg-surface rounded-lg shadow-soft group">
+<summary class="flex items-center justify-between p-4 cursor-pointer">
+<h2 class="font-display font-bold text-background-dark text-base pr-4">Kapan jadwal tes seleksi diadakan?</h2>
+<span class="material-symbols-outlined text-muted transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-background-dark/80 font-body text-sm leading-relaxed">
+                Jadwal tes akan diumumkan setelah seluruh berkas diverifikasi. Pemberitahuan akan dikirimkan melalui WhatsApp dan notifikasi di dalam aplikasi.
+            </div>
+</details>
+<!-- Accordion Item 4 -->
+<details class="bg-surface rounded-lg shadow-soft group">
+<summary class="flex items-center justify-between p-4 cursor-pointer">
+<h2 class="font-display font-bold text-background-dark text-base pr-4">Bagaimana fasilitas di asrama?</h2>
+<span class="material-symbols-outlined text-muted transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-background-dark/80 font-body text-sm leading-relaxed">
+                Asrama dilengkapi dengan ranjang bertingkat, lemari pribadi, kipas angin, dan kamar mandi dalam. Terdapat juga ruang jemur dan area belajar bersama.
+            </div>
+</details>
+<!-- Empty State (Hidden by default, shown if search fails) -->
+<!--
+        <div class="flex flex-col items-center justify-center py-12 text-center">
+            <img src="placeholder" data-alt="A soft, minimalist illustration of a magnifying glass with a calming sage green leaf motif growing around its handle, set against a pristine white background. The style is modern, friendly, and organic, using a light mode aesthetic with warm terracotta accents and soft, diffused shadows." class="w-48 h-48 mb-6 object-contain">
+            <h3 class="font-display font-bold text-lg text-background-dark mb-2">Tidak menemukan jawaban?</h3>
+            <p class="text-muted text-sm px-8">Gunakan tombol chat di bawah untuk bertanya langsung kepada admin kami.</p>
+        </div>
+        -->
+</main>
+<!-- Floating WhatsApp FAB -->
+<a class="fixed bottom-24 right-4 z-20 w-14 h-14 bg-primary text-surface rounded-full flex items-center justify-center shadow-fab hover:scale-105 transition-transform" href="#">
+<span class="material-symbols-outlined text-[32px]">chat</span>
+</a>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-surface rounded-t-lg shadow-[0_-4px_24px_rgba(107,142,107,0.06)] flex items-center justify-around px-2 z-30">
+<a class="flex flex-col items-center gap-1 p-2 w-16 group" href="#">
+<span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">home</span>
+<span class="text-[10px] font-bold text-muted group-hover:text-primary transition-colors font-display">Beranda</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 w-16 group" href="#">
+<span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">edit_document</span>
+<span class="text-[10px] font-bold text-muted group-hover:text-primary transition-colors font-display">Formulir</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 w-16 bg-background-light rounded-2xl" href="#">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">help</span>
+<span class="text-[10px] font-bold text-primary font-display">FAQ</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 w-16 group" href="#">
+<span class="material-symbols-outlined text-muted group-hover:text-primary transition-colors">person</span>
+<span class="text-[10px] font-bold text-muted group-hover:text-primary transition-colors font-display">Akun</span>
+</a>
+</nav>
+</body></html>

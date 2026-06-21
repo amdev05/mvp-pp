@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profil &amp; Pendidikan - The Modern Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#0ed89f",
+          "background-light": "#f6f8f7",
+          "background-dark": "#10221d",
+          "surface": "#ffffff",
+          "text-main": "#111827",
+          "text-muted": "#6B7280",
+          "border-light": "#E5E7EB",
+        },
+        fontFamily: {
+          "display": ["Plus Jakarta Sans"],
+          "body": ["Plus Jakarta Sans"]
+        },
+        borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: theme('colors.background-light');
+    color: theme('colors.text-main');
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased min-h-screen pb-12">
+<!-- Shared TopAppBar - Destination Screen (browsing info), so include it -->
+<div class="relative flex h-auto w-full flex-col bg-background-light group/design-root overflow-x-hidden">
+<div class="flex items-center bg-background-light p-4 pb-2 justify-between sticky top-0 z-10 backdrop-blur-md bg-opacity-80">
+<a class="text-text-main flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</a>
+<h2 class="text-text-main text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Profil &amp; Pendidikan</h2>
+</div>
+</div>
+<main class="px-4 md:px-6 max-w-2xl mx-auto w-full">
+<!-- Hero Typography Header -->
+<section class="pt-[80px] pb-10">
+<h1 class="text-text-main tracking-tight text-[40px] md:text-[48px] font-extrabold leading-[1.1] mb-4">Filosofi Pendidikan</h1>
+<p class="text-text-muted text-base md:text-lg leading-relaxed font-medium">Membangun generasi unggul melalui integrasi nilai-nilai spiritual tradisional dengan keunggulan akademik modern di lingkungan yang asri.</p>
+</section>
+<!-- 2x2 Statistics Grid -->
+<section class="mb-16">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1 bg-surface rounded-lg p-5 border border-border-light shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
+<p class="text-text-muted text-sm font-semibold uppercase tracking-wider">Pengajar S2</p>
+<p class="text-primary text-3xl font-extrabold leading-tight">100%</p>
+</div>
+<div class="flex flex-col gap-1 bg-surface rounded-lg p-5 border border-border-light shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
+<p class="text-text-muted text-sm font-semibold uppercase tracking-wider">Hafalan Rata-rata</p>
+<p class="text-primary text-3xl font-extrabold leading-tight">15 Juz</p>
+</div>
+<div class="flex flex-col gap-1 bg-surface rounded-lg p-5 border border-border-light shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
+<p class="text-text-muted text-sm font-semibold uppercase tracking-wider">Fasilitas Modern</p>
+<p class="text-primary text-3xl font-extrabold leading-tight">24/7</p>
+</div>
+<div class="flex flex-col gap-1 bg-surface rounded-lg p-5 border border-border-light shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
+<p class="text-text-muted text-sm font-semibold uppercase tracking-wider">Alumni Global</p>
+<p class="text-primary text-3xl font-extrabold leading-tight">50+</p>
+</div>
+</div>
+</section>
+<!-- Section Title for Accordion -->
+<h3 class="text-2xl font-bold text-text-main mb-6 tracking-tight">Kurikulum Inti</h3>
+<!-- Curriculum Accordion -->
+<section class="flex flex-col" x-data="{ active: 1 }">
+<!-- Item 1 -->
+<div class="border-b border-border-light py-4">
+<button @click="active = active === 1 ? null : 1" class="w-full flex items-center justify-between py-2 focus:outline-none group">
+<span class="text-lg font-semibold text-text-main group-hover:text-primary transition-colors">Tahfidz Al-Qur'an</span>
+<span :class="active === 1 ? 'rotate-180' : ''" class="material-symbols-outlined text-primary transition-transform duration-300">remove</span>
+</button>
+<div x-cloak="" x-collapse="" x-show="active === 1">
+<p class="text-text-muted text-base leading-relaxed pt-2 pb-4">
+          Metodologi mutakhir yang menggabungkan talaqqi tradisional dengan pemantauan digital. Target minimal 15 Juz sebelum kelulusan dengan penekanan pada tajwid dan pemahaman mendalam.
+        </p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="border-b border-border-light py-4">
+<button @click="active = active === 2 ? null : 2" class="w-full flex items-center justify-between py-2 focus:outline-none group">
+<span class="text-lg font-semibold text-text-main group-hover:text-primary transition-colors">Adab &amp; Akhlak</span>
+<span :class="active === 2 ? 'rotate-180' : ''" class="material-symbols-outlined text-primary transition-transform duration-300">remove</span>
+</button>
+<div x-cloak="" x-collapse="" x-show="active === 2">
+<p class="text-text-muted text-base leading-relaxed pt-2 pb-4">
+          Pendidikan karakter berbasis pembiasaan (habituation). Santri dididik untuk memiliki kepekaan sosial, tata krama tinggi, dan kepemimpinan Islami yang diaplikasikan dalam kehidupan asrama sehari-hari.
+        </p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="border-b border-border-light py-4">
+<button @click="active = active === 3 ? null : 3" class="w-full flex items-center justify-between py-2 focus:outline-none group">
+<span class="text-lg font-semibold text-text-main group-hover:text-primary transition-colors">Sains &amp; Teknologi</span>
+<span :class="active === 3 ? 'rotate-180' : ''" class="material-symbols-outlined text-primary transition-transform duration-300">remove</span>
+</button>
+<div x-cloak="" x-collapse="" x-show="active === 3">
+<p class="text-text-muted text-base leading-relaxed pt-2 pb-4">
+          Kurikulum nasional yang diperkaya dengan program STEM (Science, Technology, Engineering, Mathematics). Dilengkapi laboratorium modern untuk mempersiapkan generasi inovator muslim.
+        </p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="border-b border-border-light py-4">
+<button @click="active = active === 4 ? null : 4" class="w-full flex items-center justify-between py-2 focus:outline-none group">
+<span class="text-lg font-semibold text-text-main group-hover:text-primary transition-colors">Bahasa Asing</span>
+<span :class="active === 4 ? 'rotate-180' : ''" class="material-symbols-outlined text-primary transition-transform duration-300">remove</span>
+</button>
+<div x-cloak="" x-collapse="" x-show="active === 4">
+<p class="text-text-muted text-base leading-relaxed pt-2 pb-4">
+          Lingkungan bilingual (Arab &amp; Inggris) yang imersif. Program ini bertujuan membekali santri agar mampu berkomunikasi di tingkat global dan mengakses literatur internasional.
+        </p>
+</div>
+</div>
+</section>
+</main>
+<style>
+  [x-cloak] { display: none !important; }
+</style>
+</body></html>

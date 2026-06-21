@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portal PPDB - Beranda</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0da566",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221a",
+                        "emerald-night": "#0A2E1F",
+                        "alabaster": "#F9F8F6",
+                        "pure-white": "#FFFFFF",
+                        "charcoal": "#1A1C19",
+                        "sage-grey": "#8D9690",
+                        "antique-gold": "#C8A97E",
+                        "error-dark": "#5C1C16"
+                    },
+                    fontFamily: {
+                        "display": ["Playfair Display", "serif"],
+                        "sans": ["DM Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem", 
+                        "sm": "0.125rem",
+                        "md": "0.25rem", 
+                        "lg": "0.25rem", 
+                        "xl": "0.25rem", 
+                        "full": "0.25rem"
+                    },
+                    boxShadow: {
+                        'subtle': '0 4px 20px rgba(0, 0, 0, 0.04)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #F9F8F6;
+            color: #1A1C19;
+            -webkit-font-smoothing: antialiased;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .nav-item.active {
+            transform: scale(1.1);
+            transition: transform 0.2s ease-in-out;
+        }
+        .nav-item.active .icon-container {
+            color: #0A2E1F;
+        }
+        .nav-item.active .dot {
+            opacity: 1;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-alabaster min-h-screen flex flex-col pb-20">
+<!-- Header Section -->
+<header class="bg-emerald-night text-pure-white pt-12 pb-8 px-6 rounded-b-md shadow-subtle relative overflow-hidden">
+<!-- Optional Decorative Element -->
+<div class="absolute top-0 right-0 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-9xl">mosque</span>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-12 h-12 bg-antique-gold/20 rounded-sm flex items-center justify-center mb-4 border border-antique-gold/30">
+<span class="material-symbols-outlined text-antique-gold text-2xl" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<h1 class="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-pure-white mb-2">Ahlan wa Sahlan, Bapak/Ibu</h1>
+<p class="text-sm text-pure-white/80 font-sans tracking-wide">Portal Penerimaan Peserta Didik Baru 2024/2025</p>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 md:px-6 py-6 max-w-2xl mx-auto w-full space-y-6">
+<!-- Welcome / Status Card -->
+<section class="bg-pure-white p-5 rounded-md shadow-subtle border border-sage-grey/20">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-serif text-xl font-semibold text-charcoal">Status Pendaftaran</h2>
+<span class="bg-antique-gold/10 text-antique-gold text-xs px-2 py-1 rounded-sm uppercase tracking-wider font-semibold border border-antique-gold/20">Aktif</span>
+</div>
+<p class="text-sm text-sage-grey leading-relaxed">
+                 Silakan lengkapi tahapan pendaftaran di bawah ini. Pastikan seluruh data terisi dengan benar sesuai dokumen resmi.
+             </p>
+<button class="mt-4 w-full bg-emerald-night text-pure-white py-3 rounded-md text-sm font-medium hover:bg-emerald-night/90 transition-colors shadow-sm">
+                 Lanjutkan ke Form Data Diri
+             </button>
+</section>
+<!-- Timeline Card -->
+<section class="bg-pure-white p-6 rounded-md shadow-subtle border border-sage-grey/20">
+<h3 class="font-serif text-lg font-semibold text-charcoal mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-antique-gold text-xl">route</span>
+                Jalur Pendaftaran
+            </h3>
+<div class="relative ml-2">
+<!-- Vertical Line -->
+<div class="absolute left-[5px] top-2 bottom-6 w-[1px] bg-sage-grey/30"></div>
+<!-- Step 1: Active -->
+<div class="relative flex items-start gap-4 mb-8">
+<div class="relative z-10 w-3 h-3 rounded-full bg-emerald-night border-[3px] border-pure-white shadow-sm mt-1 ring-1 ring-emerald-night/20"></div>
+<div>
+<h4 class="text-base font-semibold text-charcoal">Pendaftaran</h4>
+<p class="text-xs text-sage-grey mt-1">Mengisi formulir dan melengkapi berkas administrasi.</p>
+<div class="mt-2 text-[11px] uppercase tracking-wider font-medium text-emerald-night flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">pending</span>
+                            Menunggu Kelengkapan
+                        </div>
+</div>
+</div>
+<!-- Step 2: Upcoming -->
+<div class="relative flex items-start gap-4 mb-8">
+<div class="relative z-10 w-3 h-3 rounded-full bg-pure-white border border-sage-grey/50 mt-1"></div>
+<div>
+<h4 class="text-base font-medium text-sage-grey">Ujian</h4>
+<p class="text-xs text-sage-grey mt-1">Tes potensi akademik dan wawancara lisan.</p>
+</div>
+</div>
+<!-- Step 3: Upcoming -->
+<div class="relative flex items-start gap-4">
+<div class="relative z-10 w-3 h-3 rounded-full bg-pure-white border border-sage-grey/50 mt-1"></div>
+<div>
+<h4 class="text-base font-medium text-sage-grey">Pengumuman</h4>
+<p class="text-xs text-sage-grey mt-1">Hasil seleksi akan diumumkan pada portal ini.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Information/Help Card -->
+<section class="bg-emerald-night/5 p-4 rounded-md border border-emerald-night/10 flex items-start gap-3">
+<span class="material-symbols-outlined text-emerald-night text-xl mt-0.5">info</span>
+<div>
+<h4 class="text-sm font-semibold text-emerald-night mb-1">Butuh Bantuan?</h4>
+<p class="text-xs text-sage-grey mb-2">Tim panitia PPDB kami siap membantu Anda selama jam kerja.</p>
+<a class="text-xs font-semibold text-emerald-night underline underline-offset-2" href="#">Hubungi via WhatsApp</a>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shared Component strictly applied) -->
+<div class="fixed bottom-0 left-0 right-0 z-50">
+<div class="flex gap-2 border-t border-[#f0f4f3] bg-white px-4 pb-3 pt-2 shadow-[0_-4px_20px_rgba(0,0,0,0.02)] max-w-2xl mx-auto w-full">
+<a class="nav-item active flex flex-1 flex-col items-center justify-end gap-1 text-[#0A2E1F]" href="#">
+<div class="relative text-[#0A2E1F] flex h-8 items-center justify-center icon-container" data-icon="House" data-size="24px" data-weight="fill">
+<!-- Subtle active dot -->
+<div class="dot absolute -top-1 w-1 h-1 bg-[#C8A97E] rounded-full"></div>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<p class="text-[#0A2E1F] text-xs font-medium leading-normal tracking-[0.015em]">Beranda</p>
+</a>
+<a class="nav-item flex flex-1 flex-col items-center justify-end gap-1 text-[#8D9690] hover:text-[#0A2E1F] transition-colors" href="#">
+<div class="relative text-current flex h-8 items-center justify-center icon-container" data-icon="Wallet" data-size="24px" data-weight="regular">
+<div class="dot absolute -top-1 w-1 h-1 bg-[#C8A97E] rounded-full opacity-0 transition-opacity"></div>
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<p class="text-current text-xs font-medium leading-normal tracking-[0.015em]">Biaya</p>
+</a>
+<a class="nav-item flex flex-1 flex-col items-center justify-end gap-1 text-[#8D9690] hover:text-[#0A2E1F] transition-colors" href="#">
+<div class="relative text-current flex h-8 items-center justify-center icon-container" data-icon="User" data-size="24px" data-weight="regular">
+<div class="dot absolute -top-1 w-1 h-1 bg-[#C8A97E] rounded-full opacity-0 transition-opacity"></div>
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-current text-xs font-medium leading-normal tracking-[0.015em]">Akun</p>
+</a>
+</div>
+<!-- Safe area padding for modern mobile devices -->
+<div class="h-4 bg-white max-w-2xl mx-auto w-full"></div>
+</div>
+</body></html>

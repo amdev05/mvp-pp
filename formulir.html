@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>PPDB Formulir - The Modern Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ed89f",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221d",
+                        "text-main": "#111827",
+                        "text-muted": "#6B7280",
+                        "error": "#DC2626"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                    animation: {
+                        'shake': 'shake 0.4s cubic-bezier(.36,.07,.19,.97) both',
+                    },
+                    keyframes: {
+                        shake: {
+                            '10%, 90%': { transform: 'translate3d(-1px, 0, 0)' },
+                            '20%, 80%': { transform: 'translate3d(2px, 0, 0)' },
+                            '30%, 50%, 70%': { transform: 'translate3d(-4px, 0, 0)' },
+                            '40%, 60%': { transform: 'translate3d(4px, 0, 0)' }
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            color: #111827;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Floating Label Styles */
+        .input-group {
+            position: relative;
+            margin-bottom: 24px;
+            padding-top: 20px;
+        }
+
+        .floating-input {
+            width: 100%;
+            border: none;
+            border-bottom: 2px solid #E5E7EB;
+            padding: 8px 0;
+            font-size: 16px;
+            background: transparent;
+            transition: border-color 0.3s ease;
+            outline: none;
+            color: #111827;
+        }
+
+        .floating-label {
+            position: absolute;
+            top: 28px;
+            left: 0;
+            font-size: 16px;
+            color: #6B7280;
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+
+        .floating-input:focus,
+        .floating-input:not(:placeholder-shown) {
+            border-bottom-color: #0ed89f;
+        }
+
+        .floating-input:focus + .floating-label,
+        .floating-input:not(:placeholder-shown) + .floating-label {
+            top: 0;
+            font-size: 13px;
+            color: #0ed89f;
+            font-weight: 500;
+        }
+
+        .floating-input.error {
+            border-bottom-color: #DC2626;
+        }
+
+        .floating-input.error + .floating-label {
+            color: #DC2626;
+        }
+
+        /* Hide scrollbar for clean look */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Glassmorphism Footer */
+        .glass-footer {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid rgba(229, 231, 235, 0.5);
+        }
+
+        /* Step Transitions */
+        .step-container {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+        }
+
+        .step {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .step.active {
+            transform: translateX(0);
+        }
+
+        .step.next {
+            transform: translateX(100%);
+        }
+
+        .step.prev {
+            transform: translateX(-100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="h-screen w-full flex flex-col overflow-hidden bg-white">
+<!-- Header / Progress Bar -->
+<header class="w-full bg-white z-50 fixed top-0 left-0">
+<div class="h-1 bg-gray-100 w-full">
+<div class="h-1 bg-primary transition-all duration-500 ease-out" id="progressBar" style="width: 33.33%;"></div>
+</div>
+<div class="px-6 py-4 flex items-center justify-between">
+<button class="p-2 -ml-2 text-text-main rounded-full active:bg-gray-100" onclick="prevStep()">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'wght' 300;">arrow_back</span>
+</button>
+<span class="text-sm font-semibold text-text-muted" id="stepIndicator">Langkah 1 dari 3</span>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 mt-16 pb-28 px-6 overflow-y-auto step-container" id="formContainer">
+<!-- Step 1: Data Siswa -->
+<div class="step active pb-10 pt-4" id="step1">
+<h1 class="text-3xl font-bold text-text-main mb-2 tracking-tight">Data Siswa</h1>
+<p class="text-text-muted mb-8 text-sm">Masukkan informasi dasar calon santri dengan benar sesuai dokumen resmi.</p>
+<form id="formStep1" onsubmit="return false;">
+<div class="input-group">
+<input class="floating-input" id="nama" placeholder=" " required="" type="text"/>
+<label class="floating-label" for="nama">Nama Lengkap</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="nisn" placeholder=" " required="" type="number"/>
+<label class="floating-label" for="nisn">NISN (Nomor Induk Siswa Nasional)</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="tempat_lahir" placeholder=" " required="" type="text"/>
+<label class="floating-label" for="tempat_lahir">Tempat Lahir</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="tanggal_lahir" placeholder=" " required="" type="date"/>
+<label class="floating-label" for="tanggal_lahir" style="top: 0; font-size: 13px; font-weight: 500;">Tanggal Lahir</label>
+</div>
+<div class="mt-6 mb-2">
+<label class="text-[13px] font-medium text-primary block mb-3">Jenis Kelamin</label>
+<div class="flex gap-4">
+<label class="flex-1 border border-gray-200 rounded-lg p-3 flex items-center justify-center gap-2 cursor-pointer transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input checked="" class="hidden" name="gender" type="radio" value="l"/>
+<span class="material-symbols-outlined text-gray-400 has-[:checked]:text-primary" style="font-variation-settings: 'FILL' 1;">male</span>
+<span class="font-medium text-sm">Laki-laki</span>
+</label>
+<label class="flex-1 border border-gray-200 rounded-lg p-3 flex items-center justify-center gap-2 cursor-pointer transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="hidden" name="gender" type="radio" value="p"/>
+<span class="material-symbols-outlined text-gray-400 has-[:checked]:text-primary" style="font-variation-settings: 'FILL' 1;">female</span>
+<span class="font-medium text-sm">Perempuan</span>
+</label>
+</div>
+</div>
+</form>
+</div>
+<!-- Step 2: Asal Sekolah -->
+<div class="step next pb-10 pt-4" id="step2">
+<h1 class="text-3xl font-bold text-text-main mb-2 tracking-tight">Asal Sekolah</h1>
+<p class="text-text-muted mb-8 text-sm">Informasi sekolah sebelumnya untuk pendataan akademik.</p>
+<form id="formStep2" onsubmit="return false;">
+<div class="input-group">
+<input class="floating-input" id="asal_sekolah" placeholder=" " required="" type="text"/>
+<label class="floating-label" for="asal_sekolah">Nama Sekolah Asal (SD/MI)</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="npsn" placeholder=" " type="text"/>
+<label class="floating-label" for="npsn">NPSN Sekolah Asal (Opsional)</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="tahun_lulus" placeholder=" " required="" type="number"/>
+<label class="floating-label" for="tahun_lulus">Tahun Lulus</label>
+</div>
+</form>
+</div>
+<!-- Step 3: Informasi Orang Tua -->
+<div class="step next pb-10 pt-4" id="step3">
+<h1 class="text-3xl font-bold text-text-main mb-2 tracking-tight">Data Orang Tua</h1>
+<p class="text-text-muted mb-8 text-sm">Kontak darurat dan wali utama santri.</p>
+<form id="formStep3" onsubmit="return false;">
+<div class="input-group">
+<input class="floating-input" id="nama_ayah" placeholder=" " required="" type="text"/>
+<label class="floating-label" for="nama_ayah">Nama Lengkap Ayah</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="no_hp_ayah" placeholder=" " required="" type="tel"/>
+<label class="floating-label" for="no_hp_ayah">Nomor WhatsApp Ayah</label>
+</div>
+<div class="input-group mt-8">
+<input class="floating-input" id="nama_ibu" placeholder=" " required="" type="text"/>
+<label class="floating-label" for="nama_ibu">Nama Lengkap Ibu</label>
+</div>
+<div class="input-group">
+<input class="floating-input" id="no_hp_ibu" placeholder=" " required="" type="tel"/>
+<label class="floating-label" for="no_hp_ibu">Nomor WhatsApp Ibu</label>
+</div>
+</form>
+</div>
+</main>
+<!-- Sticky Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full glass-footer p-4 z-50 rounded-t-xl pb-safe">
+<button class="w-full bg-primary text-white font-semibold py-4 rounded-full text-[15px] shadow-[0_10px_20px_-10px_rgba(14,216,159,0.5)] active:scale-[0.98] transition-transform flex items-center justify-center gap-2" id="nextBtn" onclick="nextStep()">
+<span>Selanjutnya</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+<script>
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        function updateUI() {
+            // Update Progress Bar
+            const progress = (currentStep / totalSteps) * 100;
+            document.getElementById('progressBar').style.width = `${progress}%`;
+
+            // Update Step Text
+            document.getElementById('stepIndicator').innerText = `Langkah ${currentStep} dari ${totalSteps}`;
+
+            // Update Button Text
+            const btnText = document.querySelector('#nextBtn span:first-child');
+            const btnIcon = document.querySelector('#nextBtn span:last-child');
+            
+            if (currentStep === totalSteps) {
+                btnText.innerText = 'Selesaikan Pendaftaran';
+                btnIcon.innerText = 'check_circle';
+            } else {
+                btnText.innerText = 'Selanjutnya';
+                btnIcon.innerText = 'arrow_forward';
+            }
+
+            // Handle Slide Transitions
+            for (let i = 1; i <= totalSteps; i++) {
+                const stepEl = document.getElementById(`step${i}`);
+                if (!stepEl) continue;
+
+                stepEl.classList.remove('active', 'next', 'prev');
+                
+                if (i === currentStep) {
+                    stepEl.classList.add('active');
+                } else if (i < currentStep) {
+                    stepEl.classList.add('prev');
+                } else {
+                    stepEl.classList.add('next');
+                }
+            }
+        }
+
+        function validateCurrentStep() {
+            const form = document.getElementById(`formStep${currentStep}`);
+            const inputs = form.querySelectorAll('input[required]');
+            let isValid = true;
+
+            inputs.forEach(input => {
+                if (!input.value.trim()) {
+                    isValid = false;
+                    input.classList.add('error');
+                    // Trigger reflow to restart animation
+                    input.parentElement.classList.remove('animate-shake');
+                    void input.parentElement.offsetWidth;
+                    input.parentElement.classList.add('animate-shake');
+                } else {
+                    input.classList.remove('error');
+                }
+            });
+
+            // Remove error class on input
+            inputs.forEach(input => {
+                input.addEventListener('input', function() {
+                    this.classList.remove('error');
+                }, { once: true });
+            });
+
+            return isValid;
+        }
+
+        function nextStep() {
+            if (!validateCurrentStep()) return;
+
+            if (currentStep < totalSteps) {
+                currentStep++;
+                updateUI();
+            } else {
+                // Submit Form Logic
+                const btn = document.getElementById('nextBtn');
+                btn.innerHTML = `<span class="material-symbols-outlined animate-spin">progress_activity</span>`;
+                btn.classList.add('opacity-80', 'cursor-not-allowed');
+                
+                setTimeout(() => {
+                    alert('Pendaftaran Berhasil Simulasi!');
+                    btn.innerHTML = `<span>Selesai</span><span class="material-symbols-outlined">check</span>`;
+                    btn.classList.remove('opacity-80', 'cursor-not-allowed');
+                }, 1500);
+            }
+        }
+
+        function prevStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                updateUI();
+            } else {
+                // Return to Dashboard logic
+                alert('Kembali ke Dashboard Simulasi');
+            }
+        }
+
+        // Handle native keyboard hiding footer
+        const initialHeight = window.innerHeight;
+        window.addEventListener('resize', () => {
+            const footer = document.querySelector('.glass-footer');
+            if (window.innerHeight < initialHeight * 0.8) {
+                // Keyboard is likely visible
+                footer.style.position = 'static';
+                footer.classList.remove('glass-footer', 'fixed', 'bottom-0');
+                footer.classList.add('bg-white', 'mt-4');
+            } else {
+                // Keyboard is hidden
+                footer.style.position = 'fixed';
+                footer.classList.add('glass-footer', 'fixed', 'bottom-0');
+                footer.classList.remove('bg-white', 'mt-4');
+            }
+        });
+    </script>
+</body></html>
